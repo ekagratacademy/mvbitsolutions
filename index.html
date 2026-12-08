@@ -1,248 +1,243 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MVB IT Solutions | Software, AI and web development</title>
+<title>MVB IT Solutions | Software, AI and web development in Hyderabad</title>
 <meta name="description" content="MVB IT Solutions builds websites, custom software, web apps, AI and data solutions. Innovate. Integrate. Elevate.">
 <meta property="og:title" content="MVB IT Solutions"><meta property="og:description" content="Websites, custom software, AI and data solutions."><meta property="og:type" content="website"><meta property="og:url" content="https://mvbitsolutions.site/"><meta property="og:image" content="https://mvbitsolutions.site/logo.png">
-<meta name="theme-color" content="#050B22"><link rel="icon" href="favicon.png">
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0A1B4D"><link rel="icon" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#050B22;--bg2:#0A1438;--tx:#E8EEFF;--mu:#9FB0DD;--bl:#2D7BFF;--sk:#2CB4FF;--gl:rgba(255,255,255,.05);--bd:rgba(130,170,255,.18);--hd:#fff;--sh:0 20px 50px rgba(0,0,0,.4)}
-[data-theme=light]{--bg:#F5F8FF;--bg2:#E9F0FF;--tx:#14213D;--mu:#53607C;--bl:#0B6BFF;--sk:#0B8CE0;--gl:rgba(255,255,255,.75);--bd:#D3DEF5;--hd:#0A1B4D;--sh:0 20px 50px rgba(10,27,77,.12)}
-*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{font:17px/1.65 'DM Sans',sans-serif;background:var(--bg);color:var(--tx);transition:background .4s,color .4s;overflow-x:hidden}
-h1,h2,h3{font-family:Sora,sans-serif;color:var(--hd);line-height:1.1;letter-spacing:-.02em}
+:root{--bg:#F3F6FD;--cd:#fff;--ink:#0A1B4D;--tx:#3A4A6B;--mu:#64739A;--bl:#0B6BFF;--sk:#18A8F5;--bd:#DCE4F6;--sh:0 20px 50px -26px rgba(10,27,77,.35)}
+[data-theme=dark]{--bg:#060C26;--cd:#0E1842;--ink:#fff;--tx:#C3D0F2;--mu:#93A5D6;--bl:#3A82FF;--sk:#35B8FF;--bd:#1F2D63;--sh:none}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font:17px/1.65 'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--tx);transition:background .3s,color .3s;overflow-x:hidden}
+h1,h2,h3{font-family:Sora,sans-serif;color:var(--ink);line-height:1.1;letter-spacing:-.02em}h4{font:700 13px 'Plus Jakarta Sans';letter-spacing:.12em;text-transform:uppercase;color:var(--sk);margin:18px 0 6px}
 a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--sk);outline-offset:3px}
-.w{max-width:1140px;margin:0 auto;padding:0 24px}section{padding:96px 0;position:relative}.alt{background:var(--bg2)}
-.glass{background:var(--gl);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--bd);border-radius:16px}
-.h2{font-size:clamp(30px,4vw,46px);font-weight:800;max-width:15em}.lede{color:var(--mu);max-width:36em;margin:14px 0 40px}
-.btn{display:inline-block;padding:13px 26px;border-radius:12px;background:linear-gradient(120deg,var(--bl),var(--sk));color:#fff;font-weight:700;text-decoration:none;border:0;transition:box-shadow .25s}
-.btn:hover{box-shadow:0 10px 30px rgba(44,180,255,.4)}.btn.g{background:none;border:1.5px solid var(--bd);color:var(--hd)}.btn.g:hover{border-color:var(--sk);box-shadow:none}
-.px{width:34px;height:34px;color:var(--sk)}
-#pre{position:fixed;inset:0;background:var(--bg);z-index:100;display:grid;place-items:center;transition:opacity .6s,visibility .6s}#pre.x{opacity:0;visibility:hidden}
-#pre div{text-align:center}#pre img{height:70px;background:#fff;padding:8px 16px;border-radius:14px;animation:pul 1.2s infinite alternate}
-#pre i{display:block;height:3px;width:160px;margin:22px auto 0;background:var(--bd);overflow:hidden;border-radius:3px}#pre i:after{content:"";display:block;height:100%;background:var(--sk);animation:ld 1s forwards}
-@keyframes ld{from{width:0}to{width:100%}}@keyframes pul{to{transform:scale(1.05)}}
-header{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
-header.s{background:var(--gl);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-color:var(--bd)}
-nav{height:70px;display:flex;align-items:center;gap:22px}nav .lg{background:#fff;border-radius:10px;padding:3px 10px;display:block}nav .lg img{height:32px;display:block}
-nav ul{display:flex;gap:22px;list-style:none;padding:0;margin-left:auto}nav ul a{text-decoration:none;color:var(--mu);font-weight:500;position:relative;padding:4px 0}
-nav ul a:after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:100%;background:var(--sk);transform:scaleX(0);transform-origin:left;transition:transform .25s}
-nav ul a.on,nav ul a:hover{color:var(--hd)}nav ul a.on:after,nav ul a:hover:after{transform:scaleX(1)}
-#th,#bg{width:42px;height:42px;border-radius:50%;border:1px solid var(--bd);background:var(--gl);display:grid;place-items:center;font-size:18px}#bg{display:none}
-.hero{min-height:100vh;display:flex;align-items:center;padding-top:110px;overflow:hidden}
-.hero:before{content:"";position:absolute;width:640px;height:640px;right:-120px;top:5%;background:radial-gradient(circle,rgba(45,123,255,.35),transparent 65%);transform:translateY(var(--py,0));pointer-events:none}
-.hero .w{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center;position:relative}
-.hero h1{font-size:clamp(40px,6vw,76px);font-weight:800}.hero h1 span{background:linear-gradient(100deg,var(--bl),var(--sk));-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block;transition:opacity .3s,transform .3s}.hero h1 span.o{opacity:0;transform:translateY(.3em)}
-.hero p{font-size:20px;color:var(--mu);margin:24px 0 34px;max-width:30em}.cta{display:flex;gap:14px;flex-wrap:wrap}
-.orb{position:relative;width:min(100%,430px);aspect-ratio:1;justify-self:center;transform:translate(var(--mx,0),var(--my,0));transition:transform .3s ease-out}
-.orb .c{position:absolute;inset:27%;background:#fff;border-radius:26px;display:grid;place-items:center;padding:12px;box-shadow:0 0 70px rgba(44,180,255,.45)}.orb .c img{width:100%}
-.rg{position:absolute;border:1px dashed var(--bd);border-radius:50%;animation:sp 28s linear infinite}.rg.a{inset:12%}.rg.b{inset:0;animation-duration:44s;animation-direction:reverse}
-.rg b{position:absolute;top:-14px;left:50%;margin-left:-45px;width:90px;text-align:center;font:700 12px Sora;padding:6px 0;border-radius:99px;background:var(--bg2);border:1px solid var(--sk);color:var(--hd);animation:sp 28s linear infinite reverse}.rg.b b{animation-duration:44s;animation-direction:normal}
-.rg b:nth-child(2){top:auto;bottom:-14px}.rg b:nth-child(3){top:50%;left:-45px;margin-top:-14px}
-@keyframes sp{to{transform:rotate(360deg)}}
-.mq{overflow:hidden;border-block:1px solid var(--bd);padding:14px 0;white-space:nowrap;background:var(--bg2)}.mq div{display:inline-block;animation:mq 28s linear infinite;font:700 22px Sora;color:var(--mu)}.mq span{margin:0 26px}.mq span:nth-child(3n+1){color:var(--sk)}@keyframes mq{to{transform:translateX(-50%)}}
-.ab{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px}.tabs{display:flex;flex-direction:column;gap:8px}
-.tabs button,.sv button{text-align:left;background:none;border:1px solid transparent;border-radius:12px;padding:12px 16px;display:flex;gap:12px;align-items:center;color:var(--mu);font-weight:700;transition:all .2s}
-.tabs button:hover,.sv button:hover{color:var(--hd);background:var(--gl)}.tabs button.on,.sv button.on{background:var(--gl);border-color:var(--sk);color:var(--hd)}
-.pn{padding:34px;min-height:290px;animation:fi .45s}.pn h3{font-size:26px;margin-bottom:12px}.pn p{color:var(--mu)}@keyframes fi{from{opacity:0;transform:translateY(12px)}}
-.st{display:flex;gap:30px;flex-wrap:wrap;margin-top:34px}.st b{display:block;font:800 44px Sora;color:var(--sk)}.st span{color:var(--mu);font-size:15px}
-.sv{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px}.sv .l{display:flex;flex-direction:column;gap:4px}.sv .px{width:24px;height:24px;flex:none}
-.cap{list-style:none;padding:0;margin:18px 0;display:grid;grid-template-columns:1fr 1fr;gap:8px}.cap li:before{content:"";display:inline-block;width:8px;height:8px;background:var(--sk);margin-right:10px;border-radius:2px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}.chips li{font:700 13.5px 'DM Sans';border:1px solid var(--bd);background:var(--gl);padding:5px 13px;border-radius:99px;color:var(--hd);transition:transform .2s,border-color .2s}.chips li:hover{transform:translateY(-3px);border-color:var(--sk)}
-.tc{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}.tc button{border:1px solid var(--bd);background:var(--gl);padding:8px 18px;border-radius:99px;font-weight:700;color:var(--mu)}.tc button.on{background:var(--bl);border-color:var(--bl);color:#fff}
-.tk{display:flex;flex-wrap:wrap;gap:14px;animation:fi .45s}.tk li{list-style:none;padding:16px 24px;font:700 18px Sora;border-radius:14px}
-.pj{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}.pc{overflow:hidden;cursor:pointer;text-align:left;padding:0;transition:transform .3s,border-color .3s}.pc:hover{transform:translateY(-6px);border-color:var(--sk)}
-.sh{height:170px;padding:18px;display:flex;align-items:flex-end;font:800 24px Sora;color:#fff;background:linear-gradient(135deg,#0A1B4D,#2D7BFF);background-size:150%;transition:background-position .5s;position:relative}.pc:hover .sh{background-position:100% 100%}
-.sh:after{content:"Screenshot placeholder";position:absolute;top:14px;right:16px;font:500 12px 'DM Sans';opacity:.75}
-.pb{padding:22px}.pb p{color:var(--mu);margin:6px 0 12px;font-size:16px}.bd{font-size:12px;color:var(--sk);font-weight:700}
-dialog{margin:auto;border:1px solid var(--bd);border-radius:18px;background:var(--bg2);color:var(--tx);width:min(680px,92vw);max-height:88vh;padding:34px;box-shadow:var(--sh)}dialog::backdrop{background:rgba(2,6,20,.7);backdrop-filter:blur(4px)}
-dialog h3{font-size:28px}dialog h4{margin:20px 0 6px;font:700 15px Sora;color:var(--sk)}dialog p,dialog li{color:var(--mu)}dialog ul{padding-left:18px}.cl{float:right;width:38px;height:38px;border-radius:50%;border:1px solid var(--bd);background:var(--gl)}
-details{border-bottom:1px solid var(--bd)}summary{list-style:none;padding:20px 4px;font:700 20px Sora;color:var(--hd);cursor:pointer;display:flex;justify-content:space-between;gap:16px}summary::-webkit-details-marker{display:none}summary:after{content:"+";color:var(--sk);transition:transform .3s}details[open] summary:after{transform:rotate(45deg)}details p{padding:0 4px 22px;color:var(--mu);max-width:40em;animation:fi .4s}summary:hover{color:var(--sk)}
-.pr{display:flex;gap:0;margin-bottom:22px;position:relative}.pr:before{content:"";position:absolute;left:0;right:0;top:19px;height:3px;background:var(--bd)}.pr:after{content:"";position:absolute;left:0;top:19px;height:3px;width:var(--w,0);background:var(--sk);transition:width .5s}
-.pr button{flex:1;position:relative;z-index:1;background:none;border:0;text-align:left;color:var(--mu);font-size:13px;font-weight:700;padding:0}.pr button i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--bg);border:2px solid var(--bd);font:800 14px Sora;font-style:normal;margin-bottom:8px;transition:all .3s}.pr button.dn i{border-color:var(--sk);color:var(--sk)}.pr button.on i{background:var(--sk);color:#06123A;transform:scale(1.15)}.pr button.on{color:var(--hd)}
-.ind{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.it{padding:22px;transition:transform .3s,border-color .3s;overflow:hidden}.it:hover{transform:translateY(-5px);border-color:var(--sk)}.it h3{font-size:18px;margin:12px 0 6px}.it p{font-size:14.5px;color:var(--mu);line-height:1.5}
-.tm{padding:44px;text-align:center;border-style:dashed}.tm p{color:var(--mu);max-width:34em;margin:10px auto 0}
-.cg{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px}.ci p{margin-bottom:16px;color:var(--mu)}.ci b{display:block;color:var(--hd)}.ci a{color:var(--sk);text-decoration:none}.so{display:flex;gap:10px;flex-wrap:wrap}.so a{border:1px solid var(--bd);padding:6px 14px;border-radius:99px;font-size:14px;font-weight:700}
-form{display:grid;gap:14px;padding:30px}.r{display:grid;grid-template-columns:1fr 1fr;gap:14px}label{display:grid;gap:6px;font-weight:700;font-size:14px}
-input,select,textarea{font:16px 'DM Sans';padding:12px 14px;border-radius:10px;border:1.5px solid var(--bd);background:var(--bg);color:var(--tx);width:100%}input:focus,select:focus,textarea:focus{border-color:var(--sk);outline:0;box-shadow:0 0 0 3px rgba(44,180,255,.25)}
-[aria-invalid=true]{border-color:#FF5C7A}.er{color:#FF7A92;font-size:13px;font-weight:500;min-height:0}.hp{position:absolute;left:-9999px}
-#fs{padding:12px 16px;border-radius:10px;font-weight:700;display:none}#fs.ok{display:block;background:rgba(40,200,120,.15);color:#3BDC8C}#fs.bad{display:block;background:rgba(255,92,122,.15);color:#FF7A92}
-.wa{position:fixed;right:20px;bottom:20px;z-index:40;width:54px;height:54px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:var(--sh);text-decoration:none;color:#fff;font:800 13px Sora}
-#up{position:fixed;right:24px;bottom:86px;z-index:40;width:44px;height:44px;border-radius:50%;opacity:0;pointer-events:none;transition:opacity .3s}#up.v{opacity:1;pointer-events:auto}
-footer{padding:30px 0;border-top:1px solid var(--bd);color:var(--mu);font-size:14.5px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-#cd,#cr{position:fixed;top:0;left:0;pointer-events:none;z-index:200;border-radius:50%;display:none}#cd{width:7px;height:7px;background:var(--sk)}#cr{width:36px;height:36px;border:1.5px solid var(--sk);transition:width .2s,height .2s,margin .2s,opacity .2s}#cr.h{width:60px;height:60px;margin:-12px 0 0 -12px;opacity:.5}
-.js .rv{opacity:0}.js .rv.in{opacity:1;animation:ri .8s cubic-bezier(.2,.7,.2,1) var(--d,0s) backwards}@keyframes ri{from{opacity:0;transform:translateY(30px)}}
-@media(max-width:900px){#bg{display:grid;margin-left:auto}nav ul{position:fixed;inset:70px 0 auto 0;flex-direction:column;background:var(--bg2);padding:20px 24px;margin:0;gap:14px;transform:translateY(-130%);transition:transform .4s;border-bottom:1px solid var(--bd)}nav ul.o{transform:none}nav .btn{display:none}
-.hero .w,.ab,.sv,.cg{grid-template-columns:1fr}.pj{grid-template-columns:1fr}.ind{grid-template-columns:1fr 1fr}.orb{max-width:300px}section{padding:70px 0}.pr button{font-size:0}}
-@media(max-width:520px){.r,.cap{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1}html{scroll-behavior:auto}}
-.sh{height:200px;padding:0;overflow:hidden}.sh:after{content:none}.sh img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}.pc:hover .sh img{transform:scale(1.06)}.sh span{position:relative;z-index:1;width:100%;padding:34px 18px 14px;background:linear-gradient(transparent,rgba(5,11,34,.88))}
-dialog{width:min(860px,94vw)}.mi{width:100%;display:block;border-radius:12px;margin:8px 0 20px;border:1px solid var(--bd);transition:transform .3s}.mi:hover{transform:scale(1.01)}
-.wa svg{width:30px;height:30px;fill:#fff}.wa:before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;animation:wp 2.4s infinite}@keyframes wp{to{transform:scale(1.6);opacity:0}}.wa{position:fixed}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}section{padding:100px 0;position:relative}
+.eb{display:inline-block;font:700 13px 'Plus Jakarta Sans';letter-spacing:.14em;text-transform:uppercase;color:var(--bl);background:rgba(11,107,255,.1);padding:6px 14px;border-radius:99px;margin-bottom:16px}
+.h2{font-size:clamp(32px,4.4vw,54px);font-weight:800;max-width:14em}.lede{color:var(--mu);font-size:18px;max-width:38em;margin:16px 0 44px}
+.btn{display:inline-block;padding:14px 28px;border-radius:14px;background:linear-gradient(120deg,var(--bl),var(--sk));color:#fff;font-weight:700;text-decoration:none;border:0;transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px -8px rgba(24,168,245,.6)}
+.btn.g{background:none;color:var(--ink);border:1.5px solid var(--bd)}.btn.g:hover{border-color:var(--sk);box-shadow:none}
+.cd{background:var(--cd);border:1px solid var(--bd);border-radius:26px;box-shadow:var(--sh)}.px{width:30px;height:30px;color:var(--sk)}
+header{position:fixed;top:14px;left:0;right:0;z-index:50}
+nav{display:flex;align-items:center;gap:16px;background:var(--cd);border:1px solid var(--bd);border-radius:99px;padding:8px 10px 8px 12px;box-shadow:var(--sh);transition:box-shadow .3s}
+nav .lg{background:#fff;border-radius:99px;padding:3px 12px;display:block;border:1px solid var(--bd)}nav .lg img{height:30px;display:block}
+nav ul{display:flex;gap:6px;list-style:none;padding:0;margin:0 auto}nav ul a{text-decoration:none;color:var(--mu);font-weight:500;padding:8px 14px;border-radius:99px;display:block;font-size:15.5px}nav ul a:hover{color:var(--ink)}nav ul a.on{background:rgba(11,107,255,.12);color:var(--bl)}
+#th,#bg{width:42px;height:42px;border-radius:50%;border:1px solid var(--bd);background:none;display:grid;place-items:center;font-size:17px;color:var(--ink)}#bg{display:none}nav .btn{padding:11px 22px}
+.hero{padding:150px 0 90px;overflow:hidden;background:radial-gradient(600px 400px at 85% 10%,rgba(24,168,245,.22),transparent 70%),radial-gradient(500px 400px at 0 90%,rgba(11,107,255,.14),transparent 70%)}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(44px,6vw,84px);font-weight:800;line-height:1.02}.hero h1 span{display:inline-block;background:linear-gradient(100deg,var(--bl),var(--sk));-webkit-background-clip:text;background-clip:text;color:transparent;transition:opacity .3s,transform .3s}.hero h1 span.o{opacity:0;transform:translateY(.3em)}
+.hero p.in{font-size:20px;color:var(--mu);margin:24px 0 34px;max-width:30em}.cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero .live{font-size:15px;margin-top:34px;color:var(--mu)}.live a{color:var(--ink);font-weight:700;text-decoration:none;border-bottom:2px solid var(--sk);margin-right:16px;display:inline-block}
+.bn{display:grid;grid-template-columns:1fr 1fr;gap:14px}.bn .t{border-radius:28px;padding:24px;animation:fl 6s ease-in-out infinite alternate}
+.bn .t1{grid-column:span 2;background:#fff;display:grid;place-items:center;border:1px solid var(--bd);padding:30px;box-shadow:var(--sh)}.bn .t1 img{width:min(100%,340px)}
+.bn .t2{background:linear-gradient(135deg,var(--bl),var(--sk));color:#fff;animation-delay:-2s}.bn .t3{background:#0A1B4D;color:#fff;animation-delay:-4s}
+.bn .t b{display:block;font:800 44px/1 Sora,sans-serif}.bn .t span{font-size:15px;opacity:.85}@keyframes fl{to{transform:translateY(-8px)}}
+.mqw{background:#0A1B4D;overflow:hidden;padding:16px 0;white-space:nowrap}.mqw div{display:inline-block;animation:mq 40s linear infinite}.mqw span{margin:0 24px;font:700 20px Sora;color:#9FB0DD}.mqw span:nth-child(3n){color:#fff}@keyframes mq{to{transform:translateX(-50%)}}
+.ab{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px}.tabs{display:flex;flex-direction:column;gap:8px}
+.tabs button{text-align:left;background:none;border:1px solid var(--bd);border-radius:16px;padding:14px 18px;font-weight:700;color:var(--mu);transition:all .2s}.tabs button:hover{background:var(--cd);color:var(--ink)}.tabs button.on{background:#0A1B4D;border-color:#0A1B4D;color:#fff}[data-theme=dark] .tabs button.on{background:var(--bl);border-color:var(--bl)}
+.pn{padding:36px;min-height:260px;animation:fi .45s}.pn h3{font-size:28px;margin-bottom:12px}@keyframes fi{from{opacity:0;transform:translateY(12px)}}
+.st{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}.st div{padding:18px 20px;border-radius:20px;border:1px solid var(--bd);background:var(--cd)}.st b{display:block;font:800 38px Sora;color:var(--bl)}.st span{font-size:14.5px;color:var(--mu)}
+.sg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.sv{text-align:left;padding:26px;border-radius:26px;background:var(--cd);border:1px solid var(--bd);display:flex;flex-direction:column;gap:8px;transition:transform .25s,border-color .25s,box-shadow .25s}.sv:nth-child(1),.sv:nth-child(6){grid-column:span 2}
+.sv:hover{transform:translateY(-5px);border-color:var(--sk);box-shadow:var(--sh)}.sv .px{width:42px;height:42px;padding:9px;border-radius:12px;background:rgba(24,168,245,.12)}.sv h3{font-size:20px}.sv p{font-size:15.5px;color:var(--mu);flex:1}.sv .mo{font-weight:700;color:var(--bl);font-size:14.5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none;margin:10px 0}.chips li{font:700 13.5px 'Plus Jakarta Sans';border:1px solid var(--bd);background:var(--bg);padding:5px 13px;border-radius:99px;color:var(--ink)}
+.fl{list-style:none;padding:0;margin:8px 0 18px;display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;font-size:15px}.fl li:before{content:"";display:inline-block;width:8px;height:8px;background:var(--sk);border-radius:2px;margin-right:10px}
+.tc{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}.tc button{border:1px solid var(--bd);background:var(--cd);padding:9px 20px;border-radius:99px;font-weight:700;color:var(--mu)}.tc button.on{background:var(--bl);border-color:var(--bl);color:#fff}
+.pj{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:44px 0;border-top:1px solid var(--bd)}.pj:nth-child(even) .pim{order:2}
+.pim{border-radius:26px;overflow:hidden;box-shadow:var(--sh);border:1px solid var(--bd);background:#0A1B4D}.pim img{width:100%;display:block;transition:transform .6s}.pj:hover .pim img{transform:scale(1.03)}
+.bd{font:700 12px 'Plus Jakarta Sans';letter-spacing:.14em;color:var(--sk)}.ptx h3{font-size:32px;margin:6px 0 6px}.tg{font-weight:500;color:var(--ink)}.ptx p{font-size:16px}
+.tg2{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.tc2{padding:26px;border-radius:24px;background:var(--cd);border:1px solid var(--bd)}.tc2 h3{font-size:19px}
+.wg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.wt{padding:26px;border-radius:26px;background:var(--cd);border:1px solid var(--bd);transition:transform .25s}.wt:hover{transform:translateY(-5px)}.wt:nth-child(1){grid-column:span 2;background:#0A1B4D;border-color:#0A1B4D}.wt:nth-child(1) h3{color:#fff;font-size:26px}.wt:nth-child(1) p{color:#B9C8F0}.wt h3{font-size:19px;margin:12px 0 6px}.wt p{font-size:15.5px;color:var(--mu)}
+#process{padding:0;height:330vh;content-visibility:visible}#process .stk{position:sticky;top:90px;padding:40px 24px;min-height:calc(100vh - 90px)}
+.pr{display:flex;position:relative;margin:34px 0 24px}.pr:before{content:"";position:absolute;left:0;right:0;top:19px;height:3px;background:var(--bd)}.pr:after{content:"";position:absolute;left:0;top:19px;height:3px;width:var(--w,0);background:var(--sk);transition:width .5s}
+.pr button{flex:1;position:relative;z-index:1;background:none;border:0;text-align:left;color:var(--mu);font-size:13px;font-weight:700;padding:0}.pr button i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--bg);border:2px solid var(--bd);font:800 14px Sora;font-style:normal;margin-bottom:8px;transition:all .3s}.pr button.dn i{border-color:var(--sk);color:var(--sk)}.pr button.on i{background:var(--bl);border-color:var(--bl);color:#fff;transform:scale(1.15)}.pr button.on{color:var(--ink)}
+#pd{padding:34px 38px;min-height:150px;animation:none}#pd h3{font-size:30px;margin-bottom:10px}
+.ig{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.it{padding:24px;border-radius:24px;background:var(--cd);border:1px solid var(--bd);transition:transform .25s,border-color .25s}.it:hover{transform:translateY(-5px);border-color:var(--sk)}.it h3{font-size:18px;margin:12px 0 6px}.it p{font-size:14.5px;color:var(--mu);line-height:1.5}
+.ts{position:relative;max-width:820px}.sl{display:none;padding:44px}.sl.on{display:block;animation:fi .5s}.sl q{display:block;font:600 24px/1.45 Sora,sans-serif;color:var(--ink);quotes:"“" "”"}.sl .who{margin-top:24px;display:flex;align-items:center;gap:14px}.sl .av{width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,var(--bl),var(--sk));color:#fff;display:grid;place-items:center;font:800 18px Sora}.sl .who b{display:block;color:var(--ink)}.sl .who span{font-size:14.5px;color:var(--mu)}
+.sm{display:inline-block;font:700 11px 'Plus Jakarta Sans';letter-spacing:.12em;background:#FFF3C4;color:#7A5B00;padding:3px 10px;border-radius:99px;margin-bottom:14px}
+.tn{display:flex;gap:10px;align-items:center;margin-top:20px}.tn>button{width:46px;height:46px;border-radius:50%;border:1px solid var(--bd);background:var(--cd);font-size:18px;color:var(--ink)}.tn>button:hover{border-color:var(--sk)}#td{display:flex;gap:8px;margin:0 10px}#td button{width:10px;height:10px;border-radius:50%;border:0;background:var(--bd);padding:0}#td button.on{background:var(--bl);width:26px;border-radius:99px}
+details{border-bottom:1px solid var(--bd)}summary{list-style:none;padding:22px 4px;font:700 20px Sora;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:16px}summary::-webkit-details-marker{display:none}summary:after{content:"+";color:var(--sk);transition:transform .3s}details[open] summary:after{transform:rotate(45deg)}details p{padding:0 4px 22px;max-width:44em;animation:fi .4s}
+#contact{background:linear-gradient(160deg,#050B22,#0A1B4D 70%,#0F3FA8);color:#C9D6F5}#contact .h2{color:#fff}#contact .lede,#contact .ci p{color:#9FB0DD}#contact .eb{background:rgba(255,255,255,.12);color:#8FD3FF}
+.cg{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px}.ci p{margin-bottom:16px}.ci b{display:block;color:#fff}.ci a{color:#7CC8FF;text-decoration:none}.so{display:flex;gap:10px;flex-wrap:wrap}.so a{border:1px solid rgba(255,255,255,.3);padding:6px 14px;border-radius:99px;font-size:14px;font-weight:700;color:#fff}
 .wb{display:inline-flex;align-items:center;gap:8px;background:#25D366;color:#fff!important;padding:8px 16px;border-radius:99px;font-weight:700}.wb svg{width:18px;height:18px;fill:#fff}
-.fl{background:#fff;border-radius:8px;padding:3px 10px;display:block}.fl img{height:28px;display:block}footer .w{align-items:center}
-/* performance */
-.glass,header.s,dialog::backdrop{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
-header.s{background:var(--bg2)}dialog::backdrop{background:rgba(2,6,20,.82)}
-[data-theme=dark] .glass{background:rgba(20,32,78,.55)}
-section:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 800px}
-#cd,#cr,.orb,.hero:before,.mq div,.rg,.wa{will-change:transform}
-.mg{transition:transform .18s ease-out,box-shadow .25s}
-.off,.off *{animation-play-state:paused!important}
-.hero:before{width:520px;height:520px}
-/* project images: show the whole picture */
-.sh{height:auto;aspect-ratio:16/10;display:block;background:#0A1B4D}.sh img{object-fit:cover}.pc:hover .sh img{transform:scale(1.03)}
-.pt{font:800 22px Sora,sans-serif;color:var(--hd);margin-bottom:4px}.pb{padding:18px 22px 22px}
+form{display:grid;gap:14px;padding:32px;color:var(--tx)}.r{display:grid;grid-template-columns:1fr 1fr;gap:14px}label{display:grid;gap:6px;font-weight:700;font-size:14px;color:var(--ink)}
+input,select,textarea{font:16px 'Plus Jakarta Sans';padding:13px 15px;border-radius:12px;border:1.5px solid var(--bd);background:var(--bg);color:var(--tx);width:100%}input:focus,select:focus,textarea:focus{border-color:var(--sk);outline:0;box-shadow:0 0 0 3px rgba(24,168,245,.25)}
+[aria-invalid=true]{border-color:#E5484D}.er{color:#E5484D;font-size:13px;font-weight:500}.hp{position:absolute;left:-9999px}
+#fs{padding:12px 16px;border-radius:12px;font-weight:700;display:none}#fs.ok{display:block;background:rgba(40,200,120,.15);color:#1F9D63}#fs.bad{display:block;background:rgba(229,72,77,.12);color:#E5484D}
+dialog{margin:auto;border:1px solid var(--bd);border-radius:26px;background:var(--cd);color:var(--tx);width:min(640px,92vw);max-height:88vh;padding:34px}dialog::backdrop{background:rgba(2,6,20,.8)}dialog h3{font-size:28px;margin-bottom:8px}dialog ul:not(.chips){padding-left:18px}.cl{float:right;width:38px;height:38px;border-radius:50%;border:1px solid var(--bd);background:none;color:var(--ink)}
+.wa{position:fixed;right:20px;bottom:20px;z-index:40;width:54px;height:54px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}.wa svg{width:30px;height:30px;fill:#fff}
+#up{position:fixed;right:24px;bottom:86px;z-index:40;width:44px;height:44px;border-radius:50%;border:1px solid var(--bd);background:var(--cd);color:var(--ink);opacity:0;pointer-events:none;transition:opacity .3s}#up.v{opacity:1;pointer-events:auto}
+footer{background:#050B22;color:#9FB0DD;padding:30px 0;font-size:14.5px}footer .w{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}footer a{color:#fff}.fl2{background:#fff;border-radius:10px;padding:3px 10px;display:block}.fl2 img{height:28px;display:block}
+section:not(.hero):not(#process){content-visibility:auto;contain-intrinsic-size:auto 800px}
+.js .rv{opacity:0}.js .rv.in{opacity:1;animation:ri .8s cubic-bezier(.2,.7,.2,1) var(--d,0s) backwards}@keyframes ri{from{opacity:0;transform:translateY(28px)}}.off,.off *{animation-play-state:paused!important}
+@media(max-width:960px){#bg{display:grid;margin-left:auto}nav ul{position:fixed;inset:80px 14px auto 14px;flex-direction:column;background:var(--cd);border:1px solid var(--bd);border-radius:24px;padding:12px;transform:translateY(-140%);transition:transform .4s;box-shadow:var(--sh);margin:0}nav ul.o{transform:none}nav .btn{display:none}
+.hero .w,.ab,.cg,.pj{grid-template-columns:1fr}.pj:nth-child(even) .pim{order:0}.sg,.wg,.ig{grid-template-columns:1fr 1fr}.tg2{grid-template-columns:1fr}.sv:nth-child(1),.sv:nth-child(6),.wt:nth-child(1){grid-column:span 2}section{padding:72px 0}.hero{padding-top:120px}.pr button{font-size:0}#process{height:280vh}.sl{padding:28px}.sl q{font-size:20px}}
+@media(max-width:560px){.sg,.wg,.ig,.r,.fl,.st{grid-template-columns:1fr}.sv:nth-child(1),.sv:nth-child(6),.wt:nth-child(1){grid-column:auto}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1}html{scroll-behavior:auto}}
+/* testimonials + faq layout */
+#feedback{background:linear-gradient(160deg,#050B22,#0A1B4D 70%,#0F3FA8);overflow:hidden;content-visibility:visible}#feedback .h2{color:#fff}#feedback .lede{color:#9FB0DD;margin-bottom:34px}#feedback .eb{background:rgba(255,255,255,.12);color:#8FD3FF}
+.tv{overflow:hidden;cursor:grab;touch-action:pan-y;outline-offset:-4px}.tv:active{cursor:grabbing}
+.tk{display:flex;gap:24px;position:relative;transition:transform .85s cubic-bezier(.22,.8,.2,1);will-change:transform;width:max-content;padding:10px 0 24px}
+.sl{display:flex;flex-direction:column;flex:0 0 min(640px,86vw);padding:36px;border-radius:30px;opacity:.32;transform:scale(.92);transition:opacity .6s,transform .6s;position:relative;user-select:none;margin:0}
+.sl.on{display:flex;animation:none;opacity:1;transform:none;box-shadow:0 30px 70px -30px rgba(0,0,0,.7)}
+.sl:before{content:"“";position:absolute;right:30px;top:8px;font:800 130px/1 Sora,sans-serif;color:var(--sk);opacity:.16;pointer-events:none}
+.sl .meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:18px}.sl .sm{margin:0}
+.pc2{font:700 12px 'Plus Jakarta Sans';letter-spacing:.1em;text-transform:uppercase;color:var(--bl);background:rgba(11,107,255,.1);padding:6px 13px;border-radius:99px}
+.sl q{font-size:clamp(18px,2vw,23px);flex:1}.sl .who{margin-top:26px;padding-top:20px;border-top:1px solid var(--bd)}.av .px{width:26px;height:26px;color:#fff}
+.tn2{display:flex;align-items:center;gap:14px;margin-top:6px}.tn2>button{width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font-size:18px;transition:background .2s,color .2s}.tn2>button:hover{background:#fff;color:#0A1B4D}
+#feedback #td{margin:0 6px}#feedback #td button{background:rgba(255,255,255,.3)}#feedback #td button.on{background:var(--sk)}
+.pgb{flex:1;max-width:260px;height:3px;background:rgba(255,255,255,.2);border-radius:3px;overflow:hidden;margin-left:auto}.pgb i{display:block;height:100%;width:0;background:var(--sk)}.pgb i.run{animation:pgr 6.5s linear forwards}@keyframes pgr{to{width:100%}}
+.tv:hover~.tn2 .pgb i,.tn2:hover .pgb i{animation-play-state:paused}
+#faq{background:linear-gradient(180deg,transparent,rgba(11,107,255,.06))}.fq2{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}.fqh{position:sticky;top:110px}.fqh .h2{font-size:clamp(30px,3.6vw,46px)}
+#fq details{background:var(--cd);border:1px solid var(--bd);border-radius:20px;margin-bottom:12px;padding:0 26px;transition:border-color .25s,box-shadow .25s}#fq details[open]{border-color:var(--sk);box-shadow:var(--sh)}#fq summary{padding:22px 0;font-size:18px}#fq details p{padding:0 0 22px}
+@media(max-width:960px){.fq2{grid-template-columns:1fr;gap:28px}.fqh{position:static}.sl{padding:26px}}
 </style></head>
 <body>
-<div id="pre"><div><img src="logo-mark.png" alt=""><i></i></div></div><div id="cd"></div><div id="cr"></div>
-<header id="hd"><div class="w"><nav aria-label="Main">
-<a class="lg" href="#home" aria-label="MVB IT Solutions"><img src="logo-mark.png" alt="MVB IT Solutions"></a>
-<ul id="nl"><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#tech">Technologies</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li></ul>
-<button id="th" aria-label="Switch theme">☾</button><a class="btn mg" href="#contact">Let's talk</a><button id="bg" aria-label="Menu" aria-expanded="false">☰</button>
-</nav></div></header>
+<header><div class="w"><nav aria-label="Main"><a class="lg" href="#home" aria-label="MVB IT Solutions"><img src="logo-mark.png" alt="MVB IT Solutions"></a>
+<ul id="nl"><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#projects">Projects</a></li><li><a href="#tech">Technologies</a></li><li><a href="#contact">Contact</a></li></ul>
+<button id="th" aria-label="Switch theme">☀</button><a class="btn" href="#contact">Let's talk</a><button id="bg" aria-label="Menu" aria-expanded="false">☰</button></nav></div></header>
 <main>
-<section class="hero" id="home"><div class="w">
-<div><h1>We build software that <span id="rt">works</span> for your business.</h1>
-<p>MVB IT Solutions designs and develops websites, custom software, AI and data solutions for startups, institutions and growing companies.</p>
-<div class="cta"><a class="btn mg" href="#services">Explore our services</a><a class="btn g mg" href="#contact">Let's work together</a></div></div>
-<div class="orb" aria-hidden="true"><div class="rg b"><b>Innovate</b><b>Integrate</b><b>Elevate</b></div><div class="rg a"></div><div class="c"><img src="logo-mark.png" alt=""></div></div>
-</div></section>
-<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+<section class="hero" id="home"><div class="w"><div>
+<span class="eb">Software · AI · Web · Hyderabad, India</span>
+<h1>Technology that <span id="rt">works</span> for your business.</h1>
+<p class="in">MVB IT Solutions designs and builds websites, custom software, and AI and data solutions for startups, institutions and growing companies.</p>
+<div class="cta"><a class="btn" href="#services">Explore our services</a><a class="btn g" href="#contact">Let's work together</a></div>
+<p class="live">Live now: <a href="https://www.ekagratacademy.online/" target="_blank" rel="noopener">Ekagrat Academy ↗</a><a href="https://meet.ekagratacademy.online/" target="_blank" rel="noopener">MeetSpace ↗</a><a href="https://www.saibalajigroup.com/" target="_blank" rel="noopener">Sai Balaji Constructions ↗</a></p></div>
+<div class="bn" id="bn"><div class="t t1"><img src="logo.png" alt="MVB IT Solutions: Innovate, Integrate, Elevate"></div><div class="t t2"><b>3</b><span>live websites delivered</span></div><div class="t t3"><b id="sc">10</b><span>service areas</span></div></div></div></section>
+<div class="mqw" aria-hidden="true"><div id="mq"></div></div>
 
-<section id="about"><div class="w"><h2 class="h2 rv">A small, engineering-led studio</h2><p class="lede rv">Pick a topic to see how we think. Founded by Vitesh Bharadwaj, an AI and data science postgraduate with enterprise Java and applied AI experience.</p>
-<div class="ab"><div class="tabs rv" id="at" role="tablist"></div><div class="glass pn" id="ap" role="tabpanel"></div></div>
-<div class="st rv" id="cn"></div></div></section>
+<section id="about"><div class="w"><span class="eb rv">About us</span><h2 class="h2 rv">A small, engineering-led studio</h2><p class="lede rv">Pick a topic to see how we think. Founded by Vitesh Bharadwaj, an AI and data science postgraduate with enterprise Java and applied AI experience.</p>
+<div class="ab"><div class="tabs rv" id="at" role="tablist"></div><div><div class="cd pn" id="ap" role="tabpanel"></div><div class="st rv" id="cn"></div></div></div></div></section>
 
-<section id="services" class="alt"><div class="w"><h2 class="h2 rv">Services built around your goals</h2><p class="lede rv">Ten service areas, one accountable team. Select one to see what is included.</p>
-<div class="sv"><div class="l rv" id="sl" role="tablist"></div><div class="glass pn" id="sp" role="tabpanel"></div></div></div></section>
+<section id="services"><div class="w"><span class="eb rv">What we do</span><h2 class="h2 rv">Services built around your goals</h2><p class="lede rv">Ten service areas, one accountable team. Select any tile for what is included.</p><div class="sg" id="sg"></div></div></section>
 
-<section id="tech"><div class="w"><h2 class="h2 rv">Tools we use every day</h2><p class="lede rv">Technologies we have used in real projects. Choose a category to explore.</p>
-<div class="tc rv" id="tt"></div><ul class="tk" id="tk"></ul></div></section>
+<section id="projects"><div class="w"><span class="eb rv">Our work</span><h2 class="h2 rv">Projects we have delivered</h2><p class="lede rv">Real products running today, plus R&amp;D prototypes. Preview images are illustrative mockups.</p><div class="tc rv" id="pf"></div><div id="pg"></div></div></section>
 
-<section id="projects" class="alt"><div class="w"><h2 class="h2 rv">Selected projects</h2><p class="lede rv">Click a project for the full story. Case study text and screenshots are drafts marked for replacement.</p>
-<div class="tc rv" id="pf"></div><div class="pj" id="pg"></div></div></section>
+<section id="tech"><div class="w"><span class="eb rv">Our toolkit</span><h2 class="h2 rv">Technologies we use every day</h2><p class="lede rv">Tools we have used in real projects, grouped by what they do.</p><div class="tg2" id="tg"></div></div></section>
 
-<section id="why"><div class="w"><h2 class="h2 rv">Why teams choose us</h2><p class="lede rv">Seven commitments we hold ourselves to on every project.</p><div class="rv" id="wy"></div></div></section>
+<section id="why"><div class="w"><span class="eb rv">Why MVB</span><h2 class="h2 rv">Seven commitments on every project</h2><p class="lede rv">The standards we hold ourselves to, whatever the size of the job.</p><div class="wg" id="wy"></div></div></section>
 
-<section id="process" class="alt"><div class="w"><h2 class="h2 rv">From first call to ongoing support</h2><p class="lede rv">Seven stages with you involved at each one. Click a stage.</p>
-<div class="pr rv" id="pr"></div><div class="glass pn" id="pd" style="min-height:140px"></div></div></section>
+<section id="process"><div class="w stk"><span class="eb rv">How we work</span><h2 class="h2 rv">From first call to ongoing support</h2><p class="lede rv" style="margin-bottom:0">Seven stages with you involved at each one. Scroll, or click a stage.</p><div class="pr" id="pr"></div><div class="cd pn" id="pd"></div></div></section>
 
-<section id="industries"><div class="w"><h2 class="h2 rv">Industries we can serve</h2><p class="lede rv">Our solutions adapt to the way each sector works.</p><div class="ind" id="in"></div></div></section>
+<section id="industries"><div class="w"><span class="eb rv">Industries</span><h2 class="h2 rv">Sectors we can serve</h2><p class="lede rv">Our solutions adapt to the way each sector works.</p><div class="ig" id="in"></div></div></section>
 
-<section id="feedback" class="alt"><div class="w"><h2 class="h2 rv">Client feedback</h2><div class="glass tm rv" style="margin-top:34px"><h3>Testimonials will appear here</h3><p>We only publish feedback from real clients, with their permission. Add yours in the <code>TESTIMONIALS</code> list in the script and this section will switch to a slider.</p></div>
-<div id="ts"></div></div></section>
+<section id="feedback"><div class="w"><span class="eb rv">Client voices</span><h2 class="h2 rv">What clients say about working with us</h2><p class="lede rv">Feedback on the applications we have deployed.</p></div>
+<div class="tv rv" id="tv" tabindex="0" aria-label="Testimonials"><div class="tk" id="sls"></div></div>
+<div class="w tn2"><button id="tp" aria-label="Previous">←</button><div id="td"></div><button id="tx" aria-label="Next">→</button><div class="pgb"><i id="pgi"></i></div></div></section>
 
-<section id="faq"><div class="w"><h2 class="h2 rv">Questions we often hear</h2><div class="rv" id="fq" style="margin-top:34px"></div></div></section>
+<section id="faq"><div class="w fq2"><div class="fqh"><span class="eb rv">FAQ</span><h2 class="h2 rv">Questions we often hear</h2><p class="lede rv" style="margin-bottom:24px">Can't find your answer? Ask us directly and we will reply within one working day.</p><a class="btn rv" href="#contact">Ask a question</a></div><div class="rv" id="fq"></div></div></section>
 
-<section id="contact" class="alt"><div class="w"><h2 class="h2 rv">Tell us what you want to build</h2><p class="lede rv">Share a few details and we will reply within one working day.</p>
+<section id="contact"><div class="w"><span class="eb rv">Contact</span><h2 class="h2 rv">Tell us what you want to build</h2><p class="lede rv">Share a few details and we will reply within one working day.</p>
 <div class="cg"><div class="ci rv" id="ci"></div>
-<form class="glass rv" id="f" novalidate><div class="r"><label>Name<input name="name" required autocomplete="name"><span class="er"></span></label><label>Email<input type="email" name="email" required autocomplete="email"><span class="er"></span></label></div>
-<div class="r"><label>Phone<input name="phone" type="tel" autocomplete="tel"><span class="er"></span></label><label>Company<input name="company" autocomplete="organization"></label></div>
+<form class="cd rv" id="f" novalidate><div class="r"><label>Name<input name="name" required minlength="2" maxlength="80" autocomplete="name"><span class="er"></span></label><label>Email<input type="email" name="email" required maxlength="254" inputmode="email" autocomplete="email"><span class="er"></span></label></div>
+<div class="r"><label>Phone<input name="phone" type="tel" required maxlength="16" inputmode="tel" placeholder="98765 43210" autocomplete="tel"><span class="er"></span></label><label>Company<input name="company" maxlength="100" autocomplete="organization"></label></div>
 <label>Service interested in<select name="service" id="fsv"></select></label>
-<label>Project description<textarea name="message" rows="4" required minlength="15"></textarea><span class="er"></span></label>
+<label>Project description<textarea name="message" rows="4" required minlength="15" maxlength="2000"></textarea><span class="er"></span></label>
 <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-<button class="btn mg" id="fb" type="submit">Send message</button><div id="fs" role="status"></div></form></div></div></section>
+<button class="btn" id="fb" type="submit">Send message</button><div id="fs" role="status"></div></form></div></div></section>
 </main>
-<a class="wa" id="wa" href="#" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a><button id="up" class="glass" aria-label="Back to top">↑</button>
-<footer><div class="w"><a class="fl" href="#home" aria-label="MVB IT Solutions"><img src="logo-mark.png" alt="MVB IT Solutions"></a><span>© <span id="yr"></span> MVB IT Solutions. Innovate • Integrate • Elevate</span><span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span></div></footer>
+<a class="wa" id="wa" href="#" aria-label="Chat on WhatsApp"></a><button id="up" aria-label="Back to top">↑</button>
+<footer><div class="w"><a class="fl2" href="#home" aria-label="MVB IT Solutions"><img src="logo-mark.png" alt="MVB IT Solutions"></a><span>© <span id="yr"></span> MVB IT Solutions · Innovate • Integrate • Elevate</span><span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span></div></footer>
 <dialog id="dg"><button class="cl" aria-label="Close" onclick="dg.close()">✕</button><div id="dc"></div></dialog>
 
 <script>
 /* ===== EDIT ME: company details and content ===== */
-var WAI='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>';
-var CFG={endpoint:"",email:"viteshbharadwaj@mvbitsolutions.site",phone:"+91 99080 48028",wa:"919908048028",loc:"Hyderabad, India",social:{
+const WAI='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>';
+const CFG={endpoint:"https://formsubmit.co/ajax/viteshbharadwaj2186@gmail.com",script:"https://script.google.com/macros/s/AKfycbwXsOIDdf6z2W44iJhjpvnWy9W-zGVniawoYEujoLU_ly5mhZ4VwSXFH1RrUWkWyqyc/exec",cc:"ekagratacademy@gmail.com",email:"viteshbharadwaj@mvbitsolutions.site",phone:"+91 99080 48028",wa:"919908048028",loc:"Hyderabad, India",social:{
 LinkedIn:"https://www.linkedin.com/company/mvb-it-solutions/posts/?viewAsMember=true"
 // ,GitHub:"#"      // uncomment and add your URL when ready
 // ,Instagram:"#"   // uncomment and add your URL when ready
 }};
-// endpoint: paste a Formspree URL (https://formspree.io/f/xxxx) to receive form messages. Empty = opens the visitor's email app.
+// Form: paste your Google Apps Script web app URL into "script" and every enquiry is emailed FROM ekagratacademy@gmail.com TO the two addresses set in the script. While "script" is empty, the form falls back to FormSubmit.
 var ABOUT=[["Who we are","MVB IT Solutions is a technology startup that designs and builds websites, software, and AI-driven tools. We keep the team small so each project gets senior attention."],["Our vision","To be the dependable technology partner that helps organisations adopt modern software and AI with confidence."],["Our mission","Turn ideas into reliable, well-designed digital products, and explain every technical choice in plain language."],["What makes us different","We combine product thinking with applied AI research experience, so we can build the website and also the intelligence behind it."],["Our approach to technology","We choose tools to fit the problem, favour simple scalable architecture, and test before we ship."],["Our commitment to clients","Transparent communication, clear scope and pricing, working demos along the way, and support after launch."]];
 var SERV=[["Website Development","Fast, responsive websites that present your business clearly and rank well.",["Business and portfolio sites","SEO-friendly structure","Domain and hosting setup","Ongoing updates"],["HTML","CSS","JavaScript"]],["Custom Software Development","Software tailored to the way your team already works.",["Requirements analysis","Scalable back ends","Role-based access","Documentation"],["Java","Spring Boot","Python"]],["Web Application Development","Portals, dashboards and platforms that run in the browser.",["Learning platforms","Booking and workflow tools","Real-time features","Admin panels"],["Node.js","Express","Flask"]],["Mobile Application Development","Mobile-friendly apps and progressive web apps for your users.",["Responsive PWAs","API integration","Notifications","Store-ready planning"],["JavaScript","REST APIs"]],["AI and Machine Learning","Practical AI: vision, language and prediction models that solve a defined problem.",["Computer vision","Chatbots and LLM apps","Model training and evaluation","Deployment"],["PyTorch","TensorFlow","OpenCV","scikit-learn"]],["Data Analytics and BI","Turn scattered data into dashboards that support decisions.",["Data cleaning","Interactive dashboards","KPI reporting","Forecasting"],["Power BI","Python","SQL"]],["Database Design and Management","Well-structured databases that stay fast as you grow.",["Schema design","Query optimisation","Migrations","Backup planning"],["MySQL","SQL"]],["UI/UX Design","Interfaces that are clear, accessible and consistent with your brand.",["Wireframes","Visual design","Clickable prototypes","Accessibility checks"],["Figma-style prototyping"]],["IT Consulting and Digital Transformation","Independent advice on what to build, buy or automate.",["Technology audits","Roadmaps","Vendor-neutral advice","Team training"],["Strategy"]],["Automation and Business Processes","Remove repetitive manual work between your tools.",["Workflow automation","Report generation","System integration","Notifications"],["Python","APIs","Low-code"]]];
 var TECH={"Programming languages":["Python","Java","JavaScript","SQL"],"Frontend":["HTML5","CSS3","JavaScript","Streamlit"],"Backend":["Spring Boot","Node.js","Express","Flask"],"Databases":["MySQL"],"AI and machine learning":["PyTorch","TensorFlow","Keras","scikit-learn","XGBoost","OpenCV","MediaPipe"],"Data analytics":["Power BI","Python","SQL"]};
-var PROJ=[["Ekagrat Academy","web","Website and learning platform for a tuition academy.","The academy needed one place for its public presence, courses and online classes.","A website plus a learning management system, linked with our meeting platform.",["Web","LMS"],["Public website","Course management","Linked live classes"]],["MeetSpace","web","Self-hosted online meetings platform.","Off-the-shelf meeting tools were costly and not integrated with the academy's own systems.","A Zoom-style meeting web app that we host ourselves and link from the LMS.",["Web","Real-time video"],["Browser-based meetings","LMS single-click join","Self-hosted"]],["Sai Balaji Constructions","web","Company website and profile brochure.","A construction firm needed a credible online presence and a brochure to hand to clients.","A professional website and printable company profile.",["Web design","Print"],["Services and projects pages","Contact enquiries","Brochure"]],["UAV CrackX","ai","Drone-based road crack detection prototype.","Road inspections are slow and subjective.","A pipeline that detects, locates and classifies cracks and monitors change over time.",["Python","OpenCV","Deep learning"],["Detection","Geolocation","Classification","Change monitoring"]]];
+var PROJ=[["Ekagrat Academy","web","Website and student, teacher and parent portals for a tuition academy.","A tuition academy offering school tuition, entrance coaching and IT courses needed one place for information, admissions and learning.","A public website with online registration and demo-class booking, plus separate student, teacher and parent logins, linked with our MeetSpace platform for live classes.",["Web","LMS","Portals"],["Program and course pages","Online registration and demo booking","Student, teacher and parent logins","Brochure download","Linked live classes"],"https://www.ekagratacademy.online/"],["MeetSpace","web","Self-hosted online meetings platform.","Off-the-shelf meeting tools were costly and not integrated with the academy's own systems.","A Zoom-style meeting web app that we host ourselves and link from the LMS.",["Web","Real-time video"],["Browser-based meetings","LMS single-click join","Self-hosted"],"https://meet.ekagratacademy.online/"],["Sai Balaji Constructions","web","Corporate website for an industrial construction company in Hyderabad.","A construction firm with over a decade of industrial and pharma work needed a credible online presence for its services, clients and awards.","A professional website covering services, expertise, major clients, key projects and locations, with a project enquiry form and brochure download.",["Web design","Enquiry forms"],["Services and expertise pages","Client showcase and testimonials","Awards and key projects","Enquiry form and brochure download"],"https://www.saibalajigroup.com/"],["UAV CrackX","ai","Drone-based road crack detection prototype.","Road inspections are slow and subjective.","A pipeline that detects, locates and classifies cracks and monitors change over time.",["Python","OpenCV","Deep learning"],["Detection","Geolocation","Classification","Change monitoring"],""]];
 var WHY=[["Client-focused development","You get a named point of contact and a say at every stage, not a black box."],["Customised solutions","We build around your workflow instead of forcing it into a template."],["Modern technologies","Current frameworks and applied AI, chosen because they fit and not because they are fashionable."],["Scalable architecture","Clean structure and documented code so the product can grow with your business."],["Quality-oriented delivery","Testing and review before every release."],["Transparent communication","Plain-language updates, clear scope, and no surprise costs."],["Continuous improvement","After launch we monitor, fix and refine based on how people really use it."]];
 var PROC=[["Understanding requirements","We listen, ask questions, and document goals, users and constraints."],["Research and planning","We choose the approach, estimate effort and agree the timeline."],["UI/UX design","You review layouts and clickable prototypes before development."],["Development","We build in short cycles and share working builds."],["Testing and QA","Functional, device and security checks before release."],["Deployment","We launch on your domain and verify everything in production."],["Maintenance and support","Updates, fixes and improvements after go-live."]];
 var IND=[["Education","Learning platforms, live classes and student dashboards."],["Healthcare","Records, scheduling and analytics tools that respect privacy."],["Construction and real estate","Project showcases, enquiry handling and site reporting."],["Retail and e-commerce","Storefronts, inventory views and customer insights."],["Manufacturing","Process dashboards, quality inspection with computer vision."],["Finance","Reporting, risk analytics and secure internal tools."],["Logistics","Tracking, billing and manifest automation."],["Startups and small businesses","An MVP or website fast, with room to scale."]];
-var FAQ=[["How long does a website take?","A typical business website takes two to four weeks once content is ready. Larger platforms are scoped after a discovery call."],["Can you work with our existing systems?","Yes. We integrate with existing databases, APIs and tools wherever possible."],["Do you provide support after launch?","Yes. We offer maintenance and improvement plans after go-live."],["Who owns the code?","You do. Ownership and handover are agreed in writing at the start."],["How do we start?","Send us a message below. We will schedule a short call to understand your needs."]];
+var FAQ=[["How long does a website take?","A typical business website takes two to four weeks once content is ready. Larger platforms are scoped after a discovery call."],["Can you work with our existing systems?","Yes. We integrate with existing databases, APIs and tools wherever possible."],["Do you provide support after launch?","Yes. We offer maintenance and improvement plans after go-live."],["Who owns the code?","You do. Ownership and handover are agreed in writing at the start."],["How do we start?","Send us a message below. We will schedule a short call to understand your needs."],["Do you host the website for us?","We can set up your domain and hosting, deploy the site and manage updates, or hand everything over to your own team."],["Can you build AI features into our product?","Yes. We build computer vision, chatbot and data analytics features and integrate them into web apps."],["What do you need from us to start?","A short description of your goal, any existing material such as logos, content or systems, and one point of contact for approvals."]];
 var IMG=["images/ekagrat","images/meetspace","images/sai-balaji","images/uav-crackx"]; // PNG is used when present, otherwise the .svg of the same name. Drop a new PNG with the same name to replace any image.
-var TESTIMONIALS=[]; // [{quote:"...",name:"...",role:"..."}]
+// Testimonials: these are SAMPLE texts about the deployed applications. Replace them with real client quotes (and delete "sample:true") before you publish.
+var TESTIMONIALS=[
+{sample:true,proj:"Ekagrat Academy · Website and LMS",quote:"Admissions, demo-class booking and student logins now live in one place, which makes day-to-day coordination much easier for our team.",name:"Academy faculty member",role:"Ekagrat Academy"},
+{sample:true,proj:"MeetSpace · Online classes",quote:"Joining a live class takes one click from the portal, and the video stays stable for the whole session.",name:"Online class coordinator",role:"Ekagrat Academy"},
+{sample:true,proj:"Sai Balaji Constructions · Website",quote:"The new website presents our services, clients and projects clearly, and enquiries now arrive in a single place.",name:"Business development team",role:"Sai Balaji Constructions"},
+{sample:true,proj:"Ekagrat Academy · Student portal",quote:"Separate logins for students and parents make it simple to follow classes, materials and results.",name:"Parent of a student",role:"Ekagrat Academy"},
+{sample:true,proj:"All projects · Working with MVB",quote:"MVB explained every step in plain language, shared working versions early, and delivered what was agreed.",name:"Project owner",role:"Client of MVB IT Solutions"}];
 /* ===== end of editable content ===== */
-var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return[].slice.call((r||document).querySelectorAll(s))},rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
-document.documentElement.classList.add("js");
-addEventListener("error",function(e){var t=e.target;if(t&&t.tagName=="IMG"&&/\.png/.test(t.src)&&!t.dataset.f&&/images\//.test(t.src)){t.dataset.f=1;t.src=t.src.replace(/\.png.*$/,".svg");var a=t.closest("a");if(a)a.href=t.src}},true);$("#yr").textContent=new Date().getFullYear();
-function ic(s){var h=0,r="";for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))>>>0;for(var y=0;y<5;y++)for(var x=0;x<5;x++){var m=x<3?x:4-x;if((h>>(y*3+m))&1||(m==2&&y==2))r+='<rect x="'+x*5+'" y="'+y*5+'" width="4" height="4" rx=".7"/>'}return'<svg class="px" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">'+r+"</svg>"}
-function tabs(box,panel,list,render,label){box.innerHTML=list.map(function(x,i){return'<button role="tab" data-i="'+i+'">'+(label?label(x):x[0])+"</button>"}).join("");
- function sel(i){$$("button",box).forEach(function(b,j){b.classList.toggle("on",i==j);b.setAttribute("aria-selected",i==j)});panel.innerHTML=render(list[i],i);panel.style.animation="none";panel.offsetWidth;panel.style.animation=""}
- box.onclick=function(e){var b=e.target.closest("button");if(b)sel(+b.dataset.i)};sel(0);return sel}
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+document.documentElement.classList.add("js");$("#yr").textContent=new Date().getFullYear();
+addEventListener("error",e=>{const t=e.target;if(t&&t.tagName=="IMG"&&/\.png/.test(t.src)&&!t.dataset.f&&/images\//.test(t.src)){t.dataset.f=1;t.src=t.src.replace(/\.png.*$/,".svg")}},true);
+const ic=s=>{let h=0,r="";for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;for(let y=0;y<5;y++)for(let x=0;x<5;x++){const m=x<3?x:4-x;if((h>>(y*3+m))&1||(m==2&&y==2))r+=`<rect x="${x*5}" y="${y*5}" width="4" height="4" rx=".7"/>`}return`<svg class="px" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${r}</svg>`};
+const li=a=>a.map(t=>`<li>${t}</li>`).join("");
 // theme
-var TH=$("#th");function setT(t){document.documentElement.dataset.theme=t;TH.textContent=t=="dark"?"☾":"☀";try{localStorage.setItem("mvb-theme",t)}catch(e){}}
-var st;try{st=localStorage.getItem("mvb-theme")}catch(e){}setT(st||(matchMedia("(prefers-color-scheme:light)").matches?"light":"dark"));
-TH.onclick=function(){setT(document.documentElement.dataset.theme=="dark"?"light":"dark")};
-// marquee
-$("#mq").innerHTML=(function(){var s="";for(var i=0;i<8;i++)s+="<span>Innovate</span><span>Integrate</span><span>Elevate</span>";return s})();
-// about + counters
-tabs($("#at"),$("#ap"),ABOUT,function(x){return"<h3>"+x[0]+"</h3><p>"+x[1]+"</p>"});
-$("#cn").innerHTML=[[SERV.length,"service areas"],[PROC.length,"stage delivery process"],[IND.length,"industries we can serve"]].map(function(c){return'<div><b data-n="'+c[0]+'">0</b><span>'+c[1]+"</span></div>"}).join("");
+const TH=$("#th");function setT(t){document.documentElement.dataset.theme=t;TH.textContent=t=="dark"?"☾":"☀";try{localStorage.setItem("mvb-theme",t)}catch(e){}}
+let st;try{st=localStorage.getItem("mvb-theme")}catch(e){}setT(st||"light");TH.onclick=()=>setT(document.documentElement.dataset.theme=="dark"?"light":"dark");
+// marquee + counters
+{const m=[...new Set(Object.values(TECH).flat())].map(t=>`<span>${t}</span>`).join("");$("#mq").innerHTML=m+m}
+$("#sc").textContent=SERV.length;
+// about
+$("#at").innerHTML=ABOUT.map((x,i)=>`<button role="tab" data-i="${i}">${x[0]}</button>`).join("");
+const as=i=>{$$("#at button").forEach((b,j)=>{b.classList.toggle("on",i==j);b.setAttribute("aria-selected",i==j)});$("#ap").innerHTML=`<h3>${ABOUT[i][0]}</h3><p>${ABOUT[i][1]}</p>`};
+$("#at").onclick=e=>{const b=e.target.closest("button");if(b)as(+b.dataset.i)};as(0);
+$("#cn").innerHTML=[[SERV.length,"service areas"],[PROC.length,"stage delivery process"],[IND.length,"industries we can serve"]].map(c=>`<div><b data-n="${c[0]}">0</b><span>${c[1]}</span></div>`).join("");
 // services
-var sv=tabs($("#sl"),$("#sp"),SERV,function(x){return"<h3>"+x[0]+"</h3><p>"+x[1]+'</p><ul class="cap">'+x[2].map(function(c){return"<li>"+c+"</li>"}).join("")+'</ul><ul class="chips">'+x[3].map(function(c){return"<li>"+c+"</li>"}).join("")+'</ul><p style="margin-top:22px"><a class="btn mg" href="#contact" data-svc="'+x[0]+'">Discuss this service</a></p>'},function(x){return ic(x[0])+x[0]});
-$("#sp").onclick=function(e){var a=e.target.closest("[data-svc]");if(a)$("#fsv").value=a.dataset.svc};
-// tech
-var tk=tabs($("#tt"),$("#tk"),Object.keys(TECH),function(k){return TECH[k].map(function(t){return'<li class="glass">'+t+"</li>"}).join("")});
-$("#tt").className="tc rv";$$("#tt button").forEach(function(b){b.removeAttribute("role")});
+$("#sg").innerHTML=SERV.map((x,i)=>`<button class="sv rv" data-i="${i}">${ic(x[0])}<h3>${x[0]}</h3><p>${x[1]}</p><span class="mo">Explore →</span></button>`).join("");
+$("#sg").onclick=e=>{const b=e.target.closest(".sv");if(!b)return;const x=SERV[b.dataset.i];$("#dc").innerHTML=`<h3>${x[0]}</h3><p>${x[1]}</p><h4>What's included</h4><ul>${li(x[2])}</ul><h4>Technologies</h4><ul class="chips">${li(x[3])}</ul><p style="margin-top:24px"><a class="btn" href="#contact" data-svc="${x[0]}">Discuss this service</a></p>`;dg.showModal()};
+dg.onclick=e=>{if(e.target==dg)dg.close();const a=e.target.closest("[data-svc]");if(a){$("#fsv").value=a.dataset.svc;dg.close()}};
 // projects
-var cats=[["all","All"],["web","Web and platforms"],["ai","AI and R&D"]];$("#pf").innerHTML=cats.map(function(c,i){return'<button data-f="'+c[0]+'" class="'+(i?"":"on")+'">'+c[1]+"</button>"}).join("");
-$("#pg").innerHTML=PROJ.map(function(p,i){return'<button class="glass pc rv" data-c="'+p[1]+'" data-i="'+i+'"><div class="sh"><img src="'+IMG[i]+'.png?v=3" alt="'+p[0]+' preview" loading="lazy" decoding="async"></div><div class="pb"><h3 class="pt">'+p[0]+'</h3><span class="bd">DRAFT DETAILS</span><p>'+p[2]+'</p><ul class="chips">'+p[5].map(function(t){return"<li>"+t+"</li>"}).join("")+"</ul></div></button>"}).join("");
-$("#pf").onclick=function(e){var b=e.target.closest("button");if(!b)return;$$("#pf button").forEach(function(x){x.classList.toggle("on",x==b)});$$(".pc").forEach(function(c){var s=b.dataset.f=="all"||c.dataset.c==b.dataset.f;c.style.display=s?"":"none";if(s){c.classList.remove("in");c.offsetWidth;c.classList.add("in")}})};
-$("#pg").onclick=function(e){var c=e.target.closest(".pc");if(!c)return;var p=PROJ[c.dataset.i];$("#dc").innerHTML='<a href="'+IMG[c.dataset.i]+'.png?v=3" target="_blank" rel="noopener" title="Open full size"><img class="mi" src="'+IMG[c.dataset.i]+'.png?v=3" alt="'+p[0]+' preview"></a>'+"<h3>"+p[0]+"</h3><p>"+p[2]+"</p><h4>Problem</h4><p>"+p[3]+"</p><h4>Solution</h4><p>"+p[4]+"</p><h4>Key features</h4><ul>"+p[6].map(function(f){return"<li>"+f+"</li>"}).join("")+'</ul><h4>Technologies</h4><ul class="chips" style="padding:0">'+p[5].map(function(t){return"<li>"+t+"</li>"}).join("")+'</ul><p style="margin-top:20px;font-size:13px">Placeholder text and illustrative images: replace with the final case study, real screenshots and live or GitHub links.</p>';dg.showModal()};
-dg.onclick=function(e){if(e.target==dg)dg.close()};
-// why, faq
-function acc(l,n){return l.map(function(x,i){return'<details name="'+n+'"'+(i?"":" open")+"><summary>"+x[0]+"</summary><p>"+x[1]+"</p></details>"}).join("")}
-$("#wy").innerHTML=acc(WHY,"w");$("#fq").innerHTML=acc(FAQ,"q");
-// process
-var pi=0;$("#pr").innerHTML=PROC.map(function(p,i){return'<button data-i="'+i+'"><i>'+(i+1)+"</i>"+p[0].split(" ")[0]+"</button>"}).join("");
-function ps(i){pi=i;$$("#pr button").forEach(function(b,j){b.classList.toggle("on",j==i);b.classList.toggle("dn",j<i)});$("#pr").style.setProperty("--w",(i/(PROC.length-1)*(100-100/PROC.length))+"%");$("#pd").innerHTML="<h3>"+(i+1)+". "+PROC[i][0]+"</h3><p>"+PROC[i][1]+"</p>"}
-$("#pr").onclick=function(e){var b=e.target.closest("button");if(b)ps(+b.dataset.i)};ps(0);
-// industries
-$("#in").innerHTML=IND.map(function(x){return'<div class="glass it rv">'+ic(x[0])+"<h3>"+x[0]+"</h3><p>"+x[1]+"</p></div>"}).join("");
-// testimonials
-if(TESTIMONIALS.length){$(".tm").remove();$("#ts").innerHTML=TESTIMONIALS.map(function(t){return'<blockquote class="glass pn" style="margin-top:20px"><p>“'+t.quote+"”</p><b>"+t.name+"</b> · "+t.role+"</blockquote>"}).join("")}
+$("#pf").innerHTML=[["all","All"],["web","Web and platforms"],["ai","AI and R&D"]].map((c,i)=>`<button data-f="${c[0]}" class="${i?"":"on"}">${c[1]}</button>`).join("");
+$("#pg").innerHTML=PROJ.map((p,i)=>`<article class="pj rv" data-c="${p[1]}"><div class="pim"><img src="${IMG[i]}.png?v=3" alt="${p[0]} preview" loading="lazy" decoding="async"></div><div class="ptx"><span class="bd">${p[7]?"LIVE WEBSITE":"PROTOTYPE"}</span><h3>${p[0]}</h3><p class="tg">${p[2]}</p><h4>The need</h4><p>${p[3]}</p><h4>What we built</h4><p>${p[4]}</p><ul class="chips">${li(p[5])}</ul><ul class="fl">${li(p[6])}</ul>${p[7]?`<a class="btn" href="${p[7]}" target="_blank" rel="noopener">Visit website ↗</a>`:""}</div></article>`).join("");
+$("#pf").onclick=e=>{const b=e.target.closest("button");if(!b)return;$$("#pf button").forEach(x=>x.classList.toggle("on",x==b));$$(".pj").forEach(c=>{const s=b.dataset.f=="all"||c.dataset.c==b.dataset.f;c.style.display=s?"":"none";if(s){c.classList.remove("in");c.offsetWidth;c.classList.add("in")}})};
+// tech, why, industries, faq
+$("#tg").innerHTML=Object.keys(TECH).map(k=>`<div class="tc2 rv"><h3>${k}</h3><ul class="chips">${li(TECH[k])}</ul></div>`).join("");
+$("#wy").innerHTML=WHY.map(x=>`<div class="wt rv">${ic(x[0])}<h3>${x[0]}</h3><p>${x[1]}</p></div>`).join("");
+$("#in").innerHTML=IND.map(x=>`<div class="it rv">${ic(x[0])}<h3>${x[0]}</h3><p>${x[1]}</p></div>`).join("");
+$("#fq").innerHTML=FAQ.map((x,i)=>`<details name="q"${i?"":" open"}><summary>${x[0]}</summary><p>${x[1]}</p></details>`).join("");
+// process (scroll-driven)
+let pi=0;const pe=$("#process");$("#pr").innerHTML=PROC.map((p,i)=>`<button data-i="${i}"><i>${i+1}</i>${p[0].split(" ")[0]}</button>`).join("");
+function ps(i){pi=i;$$("#pr button").forEach((b,j)=>{b.classList.toggle("on",j==i);b.classList.toggle("dn",j<i)});$("#pr").style.setProperty("--w",(i/(PROC.length-1)*(100-100/PROC.length))+"%");$("#pd").innerHTML=`<h3>${i+1}. ${PROC[i][0]}</h3><p>${PROC[i][1]}</p>`}
+$("#pr").onclick=e=>{const b=e.target.closest("button");if(!b)return;const i=+b.dataset.i;scrollTo({top:pe.getBoundingClientRect().top+scrollY+((i+.5)/PROC.length)*(pe.offsetHeight-innerHeight),behavior:rm?"auto":"smooth"})};ps(0);
+// testimonials carousel
+const TS=TESTIMONIALS,trk=$("#sls"),tv=$("#tv"),pgi=$("#pgi");let ti=0,dx=0,sx=null;
+trk.innerHTML=TS.map(t=>`<figure class="cd sl"><div class="meta"><span class="pc2">${t.proj}</span>${t.sample?'<span class="sm">SAMPLE</span>':""}</div><q>${t.quote}</q><div class="who"><div class="av">${ic(t.name)}</div><div><b>${t.name}</b><span>${t.role}</span></div></div></figure>`).join("");
+$("#td").innerHTML=TS.map((t,i)=>`<button aria-label="Testimonial ${i+1}" data-i="${i}"></button>`).join("");
+function tsw(i,now){ti=(i+TS.length)%TS.length;const sl=$$(".sl");trk.style.transition=now?"none":"";trk.style.transform=`translate3d(${tv.clientWidth/2-(sl[ti].offsetLeft+sl[ti].offsetWidth/2)}px,0,0)`;sl.forEach((x,j)=>x.classList.toggle("on",j==ti));$$("#td button").forEach((b,j)=>b.classList.toggle("on",j==ti));pgi.classList.remove("run");void pgi.offsetWidth;if(!rm)pgi.classList.add("run")}
+$("#tp").onclick=()=>tsw(ti-1);$("#tx").onclick=()=>tsw(ti+1);$("#td").onclick=e=>{const b=e.target.closest("button");if(b)tsw(+b.dataset.i)};
+trk.onclick=e=>{if(Math.abs(dx)>5)return;const s=e.target.closest(".sl"),i=$$(".sl").indexOf(s);if(s&&i!=ti)tsw(i)};
+pgi.addEventListener("animationend",()=>tsw(ti+1));
+tv.addEventListener("pointerdown",e=>{sx=e.clientX;dx=0});addEventListener("pointermove",e=>{if(sx!=null)dx=e.clientX-sx},{passive:true});addEventListener("pointerup",()=>{if(sx!=null&&Math.abs(dx)>50)tsw(ti+(dx<0?1:-1));sx=null});
+tv.addEventListener("keydown",e=>{if(e.key=="ArrowRight")tsw(ti+1);if(e.key=="ArrowLeft")tsw(ti-1)});
+addEventListener("resize",()=>tsw(ti,true));addEventListener("load",()=>tsw(ti,true));tsw(0,true);
 // contact
-$("#fsv").innerHTML=SERV.map(function(s){return"<option>"+s[0]+"</option>"}).join("")+"<option>Something else</option>";
-$("#ci").innerHTML='<p><b>Email</b><a href="mailto:'+CFG.email+'">'+CFG.email+'</a></p><p><b>Phone</b><a href="tel:'+CFG.phone.replace(/\s/g,"")+'">'+CFG.phone+'</a></p><p><b>WhatsApp</b><a class="wb" href="https://wa.me/'+CFG.wa+'" target="_blank" rel="noopener">'+WAI+'Chat with us</a></p><p><b>Location</b>'+CFG.loc+'</p><div class="so">'+Object.keys(CFG.social).map(function(k){return'<a href="'+CFG.social[k]+'" target="_blank" rel="noopener">'+k+"</a>"}).join("")+"</div>";
-$("#wa").href="https://wa.me/"+CFG.wa+"?text="+encodeURIComponent("Hello MVB IT Solutions, I'd like to discuss a project.");
-var f=$("#f"),t0=Date.now();
-function bad(el,m){el.setAttribute("aria-invalid","true");el.nextElementSibling&&(el.nextElementSibling.textContent=m);return 1}
-f.onsubmit=function(e){e.preventDefault();var n=0;$$("input,textarea",f).forEach(function(i){i.removeAttribute("aria-invalid");var s=i.nextElementSibling;if(s&&s.className=="er")s.textContent=""});
- var d=f.elements;if(!d.name.value.trim())n+=bad(d.name,"Please enter your name.");if(!/^\S+@\S+\.\S+$/.test(d.email.value))n+=bad(d.email,"Enter a valid email address.");if(d.phone.value&&!/^[+\d][\d\s()-]{6,}$/.test(d.phone.value))n+=bad(d.phone,"Enter a valid phone number.");if(d.message.value.trim().length<15)n+=bad(d.message,"Please describe your project (15+ characters).");
- if(n)return;var fs=$("#fs");fs.className="";if(d.website.value||Date.now()-t0<2500){fs.className="ok";fs.textContent="Thanks! We'll be in touch soon.";return}
- var o={};["name","email","phone","company","service","message"].forEach(function(k){o[k]=d[k].value.trim()});var b=$("#fb");b.disabled=true;b.textContent="Sending…";
- function done(ok,m){b.disabled=false;b.textContent="Send message";fs.className=ok?"ok":"bad";fs.textContent=m;if(ok)f.reset()}
- if(!CFG.endpoint){location.href="mailto:"+CFG.email+"?subject="+encodeURIComponent("Enquiry: "+o.service)+"&body="+encodeURIComponent("Name: "+o.name+"\nEmail: "+o.email+"\nPhone: "+o.phone+"\nCompany: "+o.company+"\n\n"+o.message);done(true,"Your email app should open with the message ready to send.");return}
- fetch(CFG.endpoint,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(o)}).then(function(r){if(!r.ok)throw 0;done(true,"Thank you! Your message has been sent. We'll reply within one working day.")}).catch(function(){done(false,"Something went wrong. Please email "+CFG.email+" directly.")})};
-// nav, scroll, mobile menu
-var hdr=$("#hd"),nl=$("#nl"),up=$("#up"),secs=["home","about","services","tech","projects","contact"].map(function(i){return document.getElementById(i)});
-$("#bg").onclick=function(){var o=nl.classList.toggle("o");this.setAttribute("aria-expanded",o)};nl.onclick=function(e){if(e.target.tagName=="A")nl.classList.remove("o")};
-up.onclick=function(){scrollTo({top:0,behavior:rm?"auto":"smooth"})};
-var cur="home";function mk(){$$("#nl a").forEach(function(a){a.classList.toggle("on",a.hash=="#"+cur)})}
-var no=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){cur=e.target.id;mk()}})},{rootMargin:"-40% 0px -55% 0px"});secs.forEach(function(el){no.observe(el)});
-var tick=false,hero=$(".hero");function sc(){tick=false;var y=scrollY;hdr.classList.toggle("s",y>30);up.classList.toggle("v",y>700);if(!rm&&y<innerHeight)hero.style.setProperty("--py",y*.2+"px")}
-addEventListener("scroll",function(){if(!tick){tick=true;requestAnimationFrame(sc)}},{passive:true});sc();
-// reveal + counters
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;e.target.classList.add("in");io.unobserve(e.target);$$("[data-n]",e.target).forEach(function(c){var n=+c.dataset.n,i=0,t=setInterval(function(){c.textContent=++i;if(i>=n)clearInterval(t)},70)})})},{threshold:.12});
-$$(".rv,.it").forEach(function(el,i){el.classList.add("rv");el.style.setProperty("--d",(i%4)*.08+"s");io.observe(el)});
-// hero word, parallax, cursor, magnetic
-var rt=$("#rt"),w=["works","scales","lasts","grows"],k=0;if(!rm)setInterval(function(){rt.classList.add("o");setTimeout(function(){rt.textContent=w[k=(k+1)%4];rt.classList.remove("o")},320)},2500);
-var orb=$(".orb"),ot=0,ox=0,oy=0;$(".hero").addEventListener("pointermove",function(e){if(rm||ot)return;ox=e.clientX;oy=e.clientY;ot=requestAnimationFrame(function(){ot=0;orb.style.transform="translate3d("+(ox/innerWidth-.5)*-30+"px,"+(oy/innerHeight-.5)*-30+"px,0)"})},{passive:true});
-if(matchMedia("(pointer:fine)").matches&&!rm){var cd=$("#cd"),cr=$("#cr"),mx=-100,my=-100,rx=-100,ry=-100,run=false,first=true;cd.style.display=cr.style.display="block";
-function loop(){rx+=(mx-rx)*.25;ry+=(my-ry)*.25;cd.style.transform="translate3d("+(mx-3)+"px,"+(my-3)+"px,0)";cr.style.transform="translate3d("+(rx-18)+"px,"+(ry-18)+"px,0)";if(Math.abs(mx-rx)<.3&&Math.abs(my-ry)<.3){run=false;return}requestAnimationFrame(loop)}
-addEventListener("pointermove",function(e){mx=e.clientX;my=e.clientY;if(first){rx=mx;ry=my;first=false}if(!run){run=true;requestAnimationFrame(loop)}},{passive:true});
-document.addEventListener("pointerover",function(e){cr.classList.toggle("h",!!(e.target.closest&&e.target.closest("a,button,summary,.pc")))},{passive:true});
-$$(".mg").forEach(function(b){b.addEventListener("pointermove",function(e){var r=b.getBoundingClientRect();b.style.transform="translate3d("+(e.clientX-r.left-r.width/2)*.2+"px,"+(e.clientY-r.top-r.height/2)*.3+"px,0)"},{passive:true});b.addEventListener("pointerleave",function(){b.style.transform=""})})}
-// pause looping animations when off screen
-var po=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle("off",!e.isIntersecting)})});[".mq",".orb"].forEach(function(q){po.observe($(q))});
-// preloader
-function hide(){$("#pre").classList.add("x")}addEventListener("load",function(){setTimeout(hide,rm?0:1000)});setTimeout(hide,3500);
+$("#fsv").innerHTML=SERV.map(s=>`<option>${s[0]}</option>`).join("")+"<option>Something else</option>";
+$("#ci").innerHTML=`<p><b>Email</b><a href="mailto:${CFG.email}">${CFG.email}</a></p><p><b>Phone</b><a href="tel:${CFG.phone.replace(/\s/g,"")}">${CFG.phone}</a></p><p><b>WhatsApp</b><a class="wb" href="https://wa.me/${CFG.wa}" target="_blank" rel="noopener">${WAI}Chat with us</a></p><p><b>Location</b>${CFG.loc}</p><div class="so">${Object.keys(CFG.social).map(k=>`<a href="${CFG.social[k]}" target="_blank" rel="noopener">${k}</a>`).join("")}</div>`;
+$("#wa").innerHTML=WAI;$("#wa").href="https://wa.me/"+CFG.wa+"?text="+encodeURIComponent("Hello MVB IT Solutions, I'd like to discuss a project.");
+const f=$("#f"),t0=Date.now();let last=0;
+const bad=(el,m)=>{el.setAttribute("aria-invalid","true");if(el.nextElementSibling)el.nextElementSibling.textContent=m;return 1};
+f.onsubmit=e=>{e.preventDefault();let n=0;$$("input,textarea",f).forEach(i=>{i.removeAttribute("aria-invalid");const s=i.nextElementSibling;if(s&&s.className=="er")s.textContent=""});
+ const d=f.elements,nm=d.name.value.trim().replace(/\s+/g," "),em=d.email.value.trim().toLowerCase(),ph=d.phone.value.replace(/[\s\-().]/g,""),ms=d.message.value.trim(),ind=/^(\+91|91|0)?[6-9]\d{9}$/.test(ph);
+ if(nm.length<2||nm.length>80||!/^[\p{L}][\p{L}\s.'-]*$/u.test(nm))n+=bad(d.name,"Enter your name (2 to 80 letters).");
+ if(em.length>254||!/^[a-z0-9._%+-]+@[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}$/.test(em))n+=bad(d.email,"Enter a valid email address, like name@example.com.");
+ if(!(ind||/^\+(?!91)[1-9]\d{7,14}$/.test(ph)))n+=bad(d.phone,"Enter a 10-digit mobile number, or +country code and number.");
+ if(d.company.value.length>100)n+=bad(d.company,"Company name is too long (max 100).");
+ if(ms.length<15||ms.length>2000)n+=bad(d.message,"Describe your project in 15 to 2000 characters.");
+ if(n)return;const fs=$("#fs");fs.className="";if(d.website.value||Date.now()-t0<2500){fs.className="ok";fs.textContent="Thanks! We'll be in touch soon.";return}
+ if(Date.now()-last<30000){fs.className="bad";fs.textContent="Please wait a few seconds before sending another message.";return}
+ const o={name:nm,email:em,phone:ind?"+91 "+ph.slice(-10):ph,company:d.company.value.trim(),service:d.service.value,message:ms},b=$("#fb");b.disabled=true;b.textContent="Sending…";
+ const done=(ok,m)=>{b.disabled=false;b.textContent="Send message";fs.className=ok?"ok":"bad";fs.textContent=m;if(ok){last=Date.now();f.reset()}};
+ (CFG.script?fetch(CFG.script,{method:"POST",body:JSON.stringify(o)}).then(r=>r.json()).then(j=>{if(!j.ok)throw j}):fetch(CFG.endpoint,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({_subject:"New enquiry from mvbitsolutions.site: "+o.service,_cc:CFG.cc,_template:"table",_captcha:"false",_honey:"",_replyto:o.email,...o})}).then(r=>r.json().catch(()=>({})).then(j=>{if(/activat/i.test(String(j.message||"")))throw{act:1,message:"Almost there: open the inbox of "+CFG.endpoint.split("/").pop()+" (check Spam too), click the FormSubmit activation link, then send your message again."};if(!r.ok||j.success===false||j.success==="false")throw j})))
+ .then(()=>done(true,"Thank you! Your message has been sent. We'll reply within one working day.")).catch(j=>{console.warn("Form error",j);done(false,j&&j.act?j.message:"We couldn't send your message"+(j&&j.message?" ("+String(j.message).slice(0,140)+")":"")+". Please email "+CFG.email+" or WhatsApp us directly.")})};
+// nav, scroll, reveal
+const hdr=$("nav"),nl=$("#nl"),up=$("#up");$("#bg").onclick=function(){this.setAttribute("aria-expanded",nl.classList.toggle("o"))};nl.onclick=e=>{if(e.target.tagName=="A")nl.classList.remove("o")};
+up.onclick=()=>scrollTo({top:0,behavior:rm?"auto":"smooth"});
+const no=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$("#nl a").forEach(a=>a.classList.toggle("on",a.hash=="#"+e.target.id))}),{rootMargin:"-40% 0px -55% 0px"});["home","about","services","projects","tech","contact"].forEach(i=>no.observe(document.getElementById(i)));
+let tick=false;function sc(){tick=false;up.classList.toggle("v",scrollY>700);const r=pe.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0){const q=Math.max(0,Math.min(.999,-r.top/(r.height-innerHeight))),k=Math.floor(q*PROC.length);if(k!=pi)ps(k)}}
+addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(sc)}},{passive:true});sc();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add("in");io.unobserve(e.target);$$("[data-n]",e.target).forEach(c=>{const n=+c.dataset.n;let i=0;const t=setInterval(()=>{c.textContent=++i;if(i>=n)clearInterval(t)},70)})}),{threshold:.12});
+$$(".rv").forEach((el,i)=>{el.style.setProperty("--d",(i%4)*.07+"s");io.observe(el)});
+const rt=$("#rt"),w=["works","scales","lasts","grows"];let k=0;if(!rm)setInterval(()=>{rt.classList.add("o");setTimeout(()=>{rt.textContent=w[k=(k+1)%4];rt.classList.remove("o")},320)},2500);
+new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle("off",!e.isIntersecting))).observe($(".mqw"));
 </script></body></html>
