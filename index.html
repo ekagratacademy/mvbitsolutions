@@ -75,6 +75,19 @@ section:not(.hero):not(#process){content-visibility:auto;contain-intrinsic-size:
 .hero .w,.ab,.cg,.pj{grid-template-columns:1fr}.pj:nth-child(even) .pim{order:0}.sg,.wg,.ig{grid-template-columns:1fr 1fr}.tg2{grid-template-columns:1fr}.sv:nth-child(1),.sv:nth-child(6),.wt:nth-child(1){grid-column:span 2}section{padding:72px 0}.hero{padding-top:120px}.pr button{font-size:0}#process{height:280vh}.sl{padding:28px}.sl q{font-size:20px}}
 @media(max-width:560px){.sg,.wg,.ig,.r,.fl,.st{grid-template-columns:1fr}.sv:nth-child(1),.sv:nth-child(6),.wt:nth-child(1){grid-column:auto}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1}html{scroll-behavior:auto}}
+[hidden]{display:none!important}
+/* Lucent product band + visit counter */
+#lucent{padding:90px 0}.lc{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:44px;border-radius:32px;background:linear-gradient(140deg,#050B22,#0A1B4D 55%,#0F3FA8);color:#C9D6F5;overflow:hidden;position:relative;box-shadow:var(--sh)}
+.lc:before{content:"";position:absolute;inset:auto -120px -160px auto;width:420px;height:420px;border-radius:50%;background:radial-gradient(closest-side,rgba(53,184,255,.35),transparent)}
+.lc .eb{background:rgba(255,255,255,.12);color:#8FD3FF}.lc h2{color:#fff;font-size:clamp(30px,3.8vw,46px);font-weight:800}.lc p{color:#9FB0DD;margin:14px 0 22px;max-width:32em}
+.lc .lmk{display:flex;align-items:center;gap:12px;margin-bottom:14px}.lc .lmk i{width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,#0B6BFF,#18A8F5 60%,#7FD8FF);display:grid;place-items:center}.lc .lmk i svg{width:26px;height:26px}.lc .lmk b{font:800 26px Sora;color:#fff}
+.lc .chips li{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#fff}.lc .lst{display:flex;gap:22px;flex-wrap:wrap;margin:6px 0 24px;font-size:14.5px}.lc .lst b{display:block;font:800 24px Sora;color:#fff}
+.lc .btn.g{color:#fff;border-color:rgba(255,255,255,.35)}.lc .pv{position:relative;border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.2);aspect-ratio:16/10;background:linear-gradient(135deg,#0B3A8F,#1477D6 55%,#5CC8F5)}
+.lc .pv .b{position:absolute;left:0;right:0;top:0;height:7%;background:rgba(10,27,77,.55);border-bottom:1px solid rgba(255,255,255,.25)}.lc .pv .i{position:absolute;left:50%;top:1.2%;width:16%;height:4.6%;margin-left:-8%;border-radius:99px;background:#05081A;animation:lpi 6s cubic-bezier(.3,.7,.2,1) infinite}
+@keyframes lpi{0%,20%,80%,100%{width:16%;margin-left:-8%;height:4.6%;border-radius:99px}32%,68%{width:40%;margin-left:-20%;height:22%;border-radius:18px}}
+.lc .pv .w1,.lc .pv .w2,.lc .pv .t{position:absolute;border-radius:14px;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.4)}.lc .pv .w1{left:5%;top:14%;width:28%;height:22%}.lc .pv .w2{right:5%;top:14%;width:28%;height:30%}.lc .pv .t{left:30%;right:30%;bottom:4%;height:10%;border-radius:99px}
+.vc{display:inline-flex;align-items:center;gap:10px;margin-top:18px;font-size:14px;color:var(--mu);font-weight:500}.vc .od{display:inline-flex;gap:3px}.vc .od span{display:grid;place-items:center;width:22px;height:30px;border-radius:7px;background:#0A1B4D;color:#fff;font:800 16px Sora;box-shadow:inset 0 -12px 0 rgba(255,255,255,.06)}[data-theme=dark] .vc .od span{background:#1F2D63}
+@media(max-width:960px){.lc{grid-template-columns:1fr;padding:30px}}
 /* testimonials + faq layout */
 #feedback{background:linear-gradient(160deg,#050B22,#0A1B4D 70%,#0F3FA8);overflow:hidden;content-visibility:visible}#feedback .h2{color:#fff}#feedback .lede{color:#9FB0DD;margin-bottom:34px}#feedback .eb{background:rgba(255,255,255,.12);color:#8FD3FF}
 .tv{overflow:hidden;cursor:grab;touch-action:pan-y;outline-offset:-4px}.tv:active{cursor:grabbing}
@@ -95,7 +108,7 @@ section:not(.hero):not(#process){content-visibility:auto;contain-intrinsic-size:
 </style></head>
 <body>
 <header><div class="w"><nav aria-label="Main"><a class="lg" href="#home" aria-label="MVB IT Solutions"><img src="logo-mark.png" alt="MVB IT Solutions"></a>
-<ul id="nl"><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#projects">Projects</a></li><li><a href="#tech">Technologies</a></li><li><a href="#contact">Contact</a></li></ul>
+<ul id="nl"><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#projects">Projects</a></li><li><a href="lucent.html">Lucent</a></li><li><a href="#tech">Technologies</a></li><li><a href="#contact">Contact</a></li></ul>
 <button id="th" aria-label="Switch theme">☀</button><a class="btn" href="#contact">Let's talk</a><button id="bg" aria-label="Menu" aria-expanded="false">☰</button></nav></div></header>
 <main>
 <section class="hero" id="home"><div class="w"><div>
@@ -103,9 +116,21 @@ section:not(.hero):not(#process){content-visibility:auto;contain-intrinsic-size:
 <h1>Technology that <span id="rt">works</span> for your business.</h1>
 <p class="in">MVB IT Solutions designs and builds websites, custom software, and AI and data solutions for startups, institutions and growing companies.</p>
 <div class="cta"><a class="btn" href="#services">Explore our services</a><a class="btn g" href="#contact">Let's work together</a></div>
-<p class="live">Live now: <a href="https://www.ekagratacademy.online/" target="_blank" rel="noopener">Ekagrat Academy ↗</a><a href="https://meet.ekagratacademy.online/" target="_blank" rel="noopener">MeetSpace ↗</a><a href="https://www.saibalajigroup.com/" target="_blank" rel="noopener">Sai Balaji Constructions ↗</a></p></div>
+<p class="live">Live now: <a href="https://www.ekagratacademy.online/" target="_blank" rel="noopener">Ekagrat Academy ↗</a><a href="https://meet.ekagratacademy.online/" target="_blank" rel="noopener">MeetSpace ↗</a><a href="https://www.saibalajigroup.com/" target="_blank" rel="noopener">Sai Balaji Constructions ↗</a></p>
+<p class="vc" id="vc" hidden><span>Website visits</span><span class="od" id="vod" aria-live="polite"></span></p></div>
 <div class="bn" id="bn"><div class="t t1"><img src="logo.png" alt="MVB IT Solutions: Innovate, Integrate, Elevate"></div><div class="t t2"><b>3</b><span>live websites delivered</span></div><div class="t t3"><b id="sc">10</b><span>service areas</span></div></div></div></section>
 <div class="mqw" aria-hidden="true"><div id="mq"></div></div>
+
+<section id="lucent"><div class="w"><div class="lc rv"><div>
+<span class="eb">Our product</span>
+<div class="lmk"><i><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2.5c.5 4.6 2.9 7 7.5 7.5-4.6.5-7 2.9-7.5 7.5-.5-4.6-2.9-7-7.5-7.5 4.6-.5 7-2.9 7.5-7.5z"/></svg></i><b>Lucent</b></div>
+<h2>Windows 11, in liquid glass</h2>
+<p>Our own desktop app for Windows 11: Lucent Island at the top of the screen, the Lucent bar, a floating glass taskbar, a new Start and Alt+Tab, widgets, a glass lock screen, app lock and battery protection. Signed updates, and your data stays on your PC.</p>
+<ul class="chips"><li>Windows 11</li><li>Electron</li><li>Native Windows APIs</li><li>Signed updates</li></ul>
+<div class="lst"><div><b id="lver">Latest</b>version</div><div id="ldw" hidden><b id="ldn">0</b>downloads from this site</div></div>
+<div class="cta"><a class="btn" href="lucent.html">Download Lucent</a><a class="btn g" href="lucent.html#features">Learn more</a></div></div>
+<a class="pv" href="lucent.html" aria-label="Open the Lucent page"><span class="b"></span><span class="i"></span><span class="w1"></span><span class="w2"></span><span class="t"></span></a>
+</div></div></section>
 
 <section id="about"><div class="w"><span class="eb rv">About us</span><h2 class="h2 rv">A small, engineering-led studio</h2><p class="lede rv">Pick a topic to see how we think. Founded by Vitesh Bharadwaj, an AI and data science postgraduate with enterprise Java and applied AI experience.</p>
 <div class="ab"><div class="tabs rv" id="at" role="tablist"></div><div><div class="cd pn" id="ap" role="tabpanel"></div><div class="st rv" id="cn"></div></div></div></div></section>
@@ -141,6 +166,7 @@ section:not(.hero):not(#process){content-visibility:auto;contain-intrinsic-size:
 <footer><div class="w"><a class="fl2" href="#home" aria-label="MVB IT Solutions"><img src="logo-mark.png" alt="MVB IT Solutions"></a><span>© <span id="yr"></span> MVB IT Solutions · Innovate • Integrate • Elevate</span><span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span></div></footer>
 <dialog id="dg"><button class="cl" aria-label="Close" onclick="dg.close()">✕</button><div id="dc"></div></dialog>
 
+<script src="site-stats.js"></script>
 <script>
 /* ===== EDIT ME: company details and content ===== */
 const WAI='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>';
@@ -240,4 +266,8 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return
 $$(".rv").forEach((el,i)=>{el.style.setProperty("--d",(i%4)*.07+"s");io.observe(el)});
 const rt=$("#rt"),w=["works","scales","lasts","grows"];let k=0;if(!rm)setInterval(()=>{rt.classList.add("o");setTimeout(()=>{rt.textContent=w[k=(k+1)%4];rt.classList.remove("o")},320)},2500);
 new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle("off",!e.isIntersecting))).observe($(".mqw"));
+// website visits (8 digits) and Lucent: the newest version and downloads from this site
+if(typeof Stats!="undefined"&&Stats.enabled){Stats.visit().then(n=>{if(n==null)return;$("#vod").innerHTML=[...Stats.pad8(n)].map(d=>`<span>${d}</span>`).join("");$("#vod").setAttribute("aria-label",Number(n).toLocaleString("en-IN")+" visits");$("#vc").hidden=false});
+ Stats.counts().then(c=>{if(c&&c.downloads!=null){$("#ldn").textContent=Number(c.downloads).toLocaleString("en-IN");$("#ldw").hidden=false}})}
+if(typeof LucentRelease!="undefined")LucentRelease.latest().then(r=>{if(r&&r.version)$("#lver").textContent="v"+r.version});
 </script></body></html>
