@@ -6,7 +6,7 @@
  *   anonKey – the anon / publishable key (never the service_role or sb_secret_ key)
  * While they are empty, the pages simply hide the counters.
  */
-const SITE_STATS = { url: '', anonKey: '' };
+const SITE_STATS = { url: 'https://rvvwnoisctecnvfhrwkj.supabase.co', anonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJ2dndub2lzY3RlY252Zmhyd2tqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYzMDM1NzMsImV4cCI6MjExMTg3OTU3M30.M6FsVwtODb_ZCWjyhAycfIfpjJCOG2ltJfNWznkXhZw' };
 
 /* Counting is done by your Supabase database (Lucent admin 2.4.0 schema), so it is the same for everyone:
  *   - a visit to the main page counts once per browser per day;
