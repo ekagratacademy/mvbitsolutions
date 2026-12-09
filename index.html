@@ -87,6 +87,7 @@ section:not(.hero):not(#process){content-visibility:auto;contain-intrinsic-size:
 @keyframes lpi{0%,20%,80%,100%{width:16%;margin-left:-8%;height:4.6%;border-radius:99px}32%,68%{width:40%;margin-left:-20%;height:22%;border-radius:18px}}
 .lc .pv .w1,.lc .pv .w2,.lc .pv .t{position:absolute;border-radius:14px;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.4)}.lc .pv .w1{left:5%;top:14%;width:28%;height:22%}.lc .pv .w2{right:5%;top:14%;width:28%;height:30%}.lc .pv .t{left:30%;right:30%;bottom:4%;height:10%;border-radius:99px}
 .vc{display:inline-flex;align-items:center;gap:10px;margin-top:18px;font-size:14px;color:var(--mu);font-weight:500}.vc .od{display:inline-flex;gap:3px}.vc .od span{display:grid;place-items:center;width:22px;height:30px;border-radius:7px;background:#0A1B4D;color:#fff;font:800 16px Sora;box-shadow:inset 0 -12px 0 rgba(255,255,255,.06)}[data-theme=dark] .vc .od span{background:#1F2D63}
+.fcount{display:inline-flex;align-items:center;gap:10px;font-size:13.5px;color:#9FB0DD}.fcount .od{display:inline-flex;gap:3px}.fcount .od span{display:grid;place-items:center;width:20px;height:28px;border-radius:7px;background:#13235A;color:#fff;font:800 15px Sora;box-shadow:inset 0 -12px 0 rgba(255,255,255,.06)}
 @media(max-width:960px){.lc{grid-template-columns:1fr;padding:30px}}
 /* testimonials + faq layout */
 #feedback{background:linear-gradient(160deg,#050B22,#0A1B4D 70%,#0F3FA8);overflow:hidden;content-visibility:visible}#feedback .h2{color:#fff}#feedback .lede{color:#9FB0DD;margin-bottom:34px}#feedback .eb{background:rgba(255,255,255,.12);color:#8FD3FF}
@@ -117,7 +118,7 @@ section:not(.hero):not(#process){content-visibility:auto;contain-intrinsic-size:
 <p class="in">MVB IT Solutions designs and builds websites, custom software, and AI and data solutions for startups, institutions and growing companies.</p>
 <div class="cta"><a class="btn" href="#services">Explore our services</a><a class="btn g" href="#contact">Let's work together</a></div>
 <p class="live">Live now: <a href="https://www.ekagratacademy.online/" target="_blank" rel="noopener">Ekagrat Academy ↗</a><a href="https://meet.ekagratacademy.online/" target="_blank" rel="noopener">MeetSpace ↗</a><a href="https://www.saibalajigroup.com/" target="_blank" rel="noopener">Sai Balaji Constructions ↗</a></p>
-<p class="vc" id="vc" hidden><span>Website visits</span><span class="od" id="vod" aria-live="polite"></span></p></div>
+</div>
 <div class="bn" id="bn"><div class="t t1"><img src="logo.png" alt="MVB IT Solutions: Innovate, Integrate, Elevate"></div><div class="t t2"><b>3</b><span>live websites delivered</span></div><div class="t t3"><b id="sc">10</b><span>service areas</span></div></div></div></section>
 <div class="mqw" aria-hidden="true"><div id="mq"></div></div>
 
@@ -163,7 +164,7 @@ section:not(.hero):not(#process){content-visibility:auto;contain-intrinsic-size:
 <button class="btn" id="fb" type="submit">Send message</button><div id="fs" role="status"></div></form></div></div></section>
 </main>
 <a class="wa" id="wa" href="#" aria-label="Chat on WhatsApp"></a><button id="up" aria-label="Back to top">↑</button>
-<footer><div class="w"><a class="fl2" href="#home" aria-label="MVB IT Solutions"><img src="logo-mark.png" alt="MVB IT Solutions"></a><span>© <span id="yr"></span> MVB IT Solutions · Innovate • Integrate • Elevate</span><span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span></div></footer>
+<footer><div class="w"><a class="fl2" href="#home" aria-label="MVB IT Solutions"><img src="logo-mark.png" alt="MVB IT Solutions"></a><span>© <span id="yr"></span> MVB IT Solutions · Innovate • Integrate • Elevate</span><span class="fcount"><span>Visitors</span><span class="od" id="vod" aria-live="polite"></span></span><span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span></div></footer>
 <dialog id="dg"><button class="cl" aria-label="Close" onclick="dg.close()">✕</button><div id="dc"></div></dialog>
 
 <script src="site-stats.js"></script>
@@ -267,7 +268,8 @@ $$(".rv").forEach((el,i)=>{el.style.setProperty("--d",(i%4)*.07+"s");io.observe(
 const rt=$("#rt"),w=["works","scales","lasts","grows"];let k=0;if(!rm)setInterval(()=>{rt.classList.add("o");setTimeout(()=>{rt.textContent=w[k=(k+1)%4];rt.classList.remove("o")},320)},2500);
 new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle("off",!e.isIntersecting))).observe($(".mqw"));
 // website visits (8 digits) and Lucent: the newest version and downloads from this site
-if(typeof Stats!="undefined"&&Stats.enabled){Stats.visit().then(n=>{if(n==null)return;$("#vod").innerHTML=[...Stats.pad8(n)].map(d=>`<span>${d}</span>`).join("");$("#vod").setAttribute("aria-label",Number(n).toLocaleString("en-IN")+" visits");$("#vc").hidden=false});
- Stats.counts().then(c=>{if(c&&c.downloads!=null){$("#ldn").textContent=Number(c.downloads).toLocaleString("en-IN");$("#ldw").hidden=false}})}
+// the visitors counter in the footer is always shown (dashes until the count arrives, or if it isn't connected)
+if(typeof Stats!="undefined"){Stats.show($("#vod"),null);if(Stats.enabled){Stats.visit().then(n=>Stats.show($("#vod"),n));
+ Stats.counts().then(c=>{if(c&&c.downloads!=null){$("#ldn").textContent=Number(c.downloads).toLocaleString("en-IN");$("#ldw").hidden=false}})}}
 if(typeof LucentRelease!="undefined")LucentRelease.latest().then(r=>{if(r&&r.version)$("#lver").textContent="v"+r.version});
 </script></body></html>

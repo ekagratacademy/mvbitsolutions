@@ -8,13 +8,15 @@
  */
 const SITE_STATS = { url: '', anonKey: '' };
 
-/* Counting is done by your Supabase database (Lucent admin 2.3.0 schema), so it is the same for everyone:
+/* Counting is done by your Supabase database (Lucent admin 2.4.0 schema), so it is the same for everyone:
  *   - a visit to the main page counts once per browser per day;
+ *   - a visit to lucent.html counts once per internet address per day;
  *   - a download counts once per browser per Lucent version, when the download really starts;
  *   - each internet address can add at most 30 visits and 10 downloads a day.
  * The only thing kept in this browser is a random ID (no name, no tracking across sites). */
 const Stats = (() => {
   const ok = /^https:\/\/[a-z0-9-]+\.supabase\.co$/i.test(SITE_STATS.url.replace(/\/+$/, '')) && SITE_STATS.anonKey.length > 20 && !/^sb_secret_/.test(SITE_STATS.anonKey);
+  if (!ok) console.warn('MVB counters: paste your Supabase Project URL and anon key into site-stats.js (SITE_STATS) to show visits and downloads.');
   const base = SITE_STATS.url.replace(/\/+$/, '');
   const uuid = () => {
     if (crypto.randomUUID) return crypto.randomUUID();
@@ -43,10 +45,28 @@ const Stats = (() => {
       if (n != null) store('mvb-visit-day', today());
       return n;
     },
-    /** totals only: { visits, downloads } */
+    /** lucent.html: count this visit (once per internet address per day); resolves to the total */
+    async lucentVisit() {
+      if (store('mvb-lucent-day') === today()) { const c = await rpc('site_counts'); return c ? c.lucentVisits : null; }
+      const n = await rpc('site_lucent_visit', { p_visitor: visitor });
+      if (n != null) store('mvb-lucent-day', today());
+      return n;
+    },
+    /** totals only: { visits, lucentVisits, downloads } */
     counts: () => rpc('site_counts'),
     /** a Lucent download has started (counted once per browser per version); resolves to the total */
     download: (version) => (/^\d{1,3}\.\d{1,3}\.\d{1,3}$/.test(version) ? rpc('site_download', { p_visitor: visitor, p_version: version }) : Promise.resolve(null)),
+    /** show a count in an element: 8-digit tiles (odometer) or a plain number; "––––––––" while unknown, so the
+        counter is always on the page */
+    show(el, n, plain) {
+      if (!el) return;
+      const known = n != null && Number.isFinite(Number(n));
+      if (plain) { el.textContent = known ? Number(n).toLocaleString('en-IN') : '–'; return; }
+      const s = known ? String(Math.max(0, Math.min(99999999, Math.floor(Number(n))))).padStart(8, '0') : '––––––––';
+      el.innerHTML = [...s].map((d) => `<span>${d}</span>`).join('');
+      el.setAttribute('aria-label', known ? Number(n).toLocaleString('en-IN') : 'not available');
+      if (!known && !ok) el.title = 'The counter isn’t connected yet (see site-stats.js)';
+    },
     /** 1234 -> "00001234" */
     pad8: (n) => String(Math.max(0, Math.min(99999999, Math.floor(Number(n) || 0)))).padStart(8, '0'),
   };
