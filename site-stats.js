@@ -31,9 +31,14 @@ const Stats = (() => {
     if (!ok) return null;
     try {
       const r = await fetch(`${base}/rest/v1/rpc/${fn}`, { method: 'POST', headers: { apikey: SITE_STATS.anonKey, Authorization: `Bearer ${SITE_STATS.anonKey}`, 'Content-Type': 'application/json' }, body: JSON.stringify(body || {}), cache: 'no-store' });
-      if (!r.ok) return null;
+      if (!r.ok) {
+        // say why in the browser's console (F12 › Console), so a setup problem is easy to spot
+        let why = ''; try { why = (await r.text()).slice(0, 300); } catch (e) { }
+        console.warn(`MVB counters: ${fn} answered ${r.status}. ${r.status === 404 ? 'Run the 2.4.0 schema.sql in Supabase, then NOTIFY pgrst, \'reload schema\';' : r.status === 401 ? 'The anon key in site-stats.js is wrong.' : ''} ${why}`);
+        return null;
+      }
       return await r.json();
-    } catch (e) { return null; }
+    } catch (e) { console.warn('MVB counters: could not reach Supabase (' + (e && e.message || e) + '). Check the URL in site-stats.js.'); return null; }
   }
   const today = () => new Date().toISOString().slice(0, 10);
   return {
